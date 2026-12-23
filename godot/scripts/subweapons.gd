@@ -22,6 +22,7 @@ static func setup_action() -> void:
 	var k := InputEventKey.new(); k.physical_keycode = KEY_C
 	InputMap.action_add_event("subcycle", k)
 	var b := InputEventJoypadButton.new(); b.button_index = JOY_BUTTON_LEFT_STICK
+	b.device = -1  # accept the action from any connected controller, not just device 0
 	InputMap.action_add_event("subcycle", b)
 
 ## Old saves only had "sub": turn it into the owned list. Also keeps the list in ORDER.

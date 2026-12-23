@@ -20,6 +20,7 @@ static func ensure_scan_action() -> void:
 	var k := InputEventKey.new(); k.physical_keycode = KEY_R
 	InputMap.action_add_event("scan", k)
 	var b := InputEventJoypadButton.new(); b.button_index = JOY_BUTTON_RIGHT_STICK
+	b.device = -1  # accept the action from any connected controller, not just device 0
 	InputMap.action_add_event("scan", b)
 
 func _init() -> void:
