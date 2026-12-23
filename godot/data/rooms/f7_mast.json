@@ -1,0 +1,44 @@
+{
+ "id":"f7_mast","name":"Silent Mast","area":"summit","floor":7,"gx":8,"gy":39,"w":1,"h":2,"theme":"relay","bg":"f7_roof",
+ "props":[],"stairs":[],"spawners":[],"enemies":[],
+ "ents":[
+  {"type":"trigger","action":"lore","flag":"lore_zaeden_carrier","speaker":"WARD NINE / UNSENT",
+   "x":4,"y":8,"w":4,"h":3,"lines":[
+    "Origin: NEAL, ZAEDEN. Destination: KRALL, TOBIN. Rejected by the simulation. Retained on the emergency carrier.",
+    "@ZAEDEN: Krall, I never asked you to stay. If you hear me say that, it's the loop.",
+    "@ZAEDEN: The first thing I did when I got clear was switch off the coffee pot.",
+    "@TOBIN: In the booth it was still hot."
+   ]}
+ ],
+ "doors":[{"side":"R","idx":1,"cx":8,"cy":40,"to":"f7_access","hidden":true}],
+ "tiles":{"width":24,"height":28,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PPPPPPPPPP===PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP...PPPPPPPPPPP",
+  "PPPPPPPPPP..............",
+  "PPPPPPPPPP..............",
+  "PPPPPPPPPP..............",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

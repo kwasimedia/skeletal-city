@@ -1,0 +1,111 @@
+{
+ "id": "f6_nursery",
+ "name": "Pod Nursery",
+ "area": "core",
+ "floor": 6,
+ "gx": 5,
+ "gy": 36,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_crew",
+ "release_rows":{"0":"PPPP...PPPPPPPPPPPPPPPPP","1":"PPPP...PPPPPPPPPPPPPPPPP","6":"PP.=====..............PP"},
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 12,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "caretaker_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "caretaker_shutter_r",
+   "x": 22,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 6,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "caretaker",
+   "flag": "caretaker_dead"
+  },
+  {
+   "type": "trigger",
+   "x": 8,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f6_nursery",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Empty pods. Prepped. Labelled.",
+    "@NORCANA: One of them has a name glyph I can read. Krall, T.",
+    "@TOBIN: ...He was saving me a seat."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "caretaker",
+   "x": 15,
+   "y": 11,
+   "rail": 3.5,
+   "skipIf": "caretaker_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":0,"cx":5,"cy":36,"to":"f6_containment","hidden":true},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 5,
+   "cy": 36,
+   "to": "f6_galleries"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 5,
+   "cy": 36,
+   "to": "f6_spine"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+	"id": "f4_gallery",
+	"name": "Retention Gallery",
+	"area": "archive",
+	"floor": 4,
+	"gx": 1,
+	"gy": 30,
+	"w": 3,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f4_gallery",
+	"props": [
+		{
+			"type": "sign",
+			"x": 202,
+			"y": 52,
+			"text": "LEGACY & RECORDS",
+			"col": "#ffa040"
+		},
+		{
+			"type": "sign",
+			"x": 905,
+			"y": 52,
+			"text": "YOUR STORY MATTERS",
+			"col": "#5ab8ff"
+		}
+	],
+	"ents": [
+		{
+			"type": "lamp",
+			"x": 10,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "lamp",
+			"x": 40,
+			"y": 3,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "lamp",
+			"x": 64,
+			"y": 4,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "trigger",
+			"x": 20,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_f4_window",
+			"speaker": "TOBIN",
+			"lines": [
+				"Look at them. Transport pods, hundreds, all flying up into the tower.",
+				"Lines down there wrapping round whole blocks.",
+				"@AUGMENT: Intake throughput up forty percent since you woke. And climbing."
+			]
+		}
+	],
+	"enemies": [
+		{
+			"type": "agent",
+			"x": 26,
+			"y": 11
+		},
+		{
+			"type": "ghost",
+			"x": 44,
+			"y": 11,
+			"ghost": "neighbor",
+			"facing": -1
+		},
+		{
+			"type": "agent",
+			"x": 62,
+			"y": 11
+		},
+		{
+			"type": "archdrone",
+			"x": 36,
+			"y": 4
+		}
+	],
+	"spawners": [],
+	"doors": [
+		{
+			"side": "L",
+			"idx": 0,
+			"cx": 1,
+			"cy": 30,
+			"to": "f4_backup"
+		},
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 3,
+			"cy": 30,
+			"to": "f4_stacks"
+		}
+	],
+	"windows": true,
+	"city": 1,
+	"tiles": {
+		"width": 72,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"........................................................................",
+			"................======............=====...........======................",
+			"........................................................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

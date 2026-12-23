@@ -1,0 +1,121 @@
+{
+	"id": "f4_consent",
+	"name": "Consent Vault",
+	"area": "archive",
+	"floor": 4,
+	"gx": 10,
+	"gy": 28,
+	"w": 2,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f4_vault",
+	"props": [
+		{
+			"type": "sign",
+			"x": 507,
+			"y": 52,
+			"text": "CONSENT ON FILE",
+			"col": "#ff3fd8",
+			"icon": "logo"
+		}
+	],
+	"ents": [
+		{
+			"type": "lamp",
+			"x": 10,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "lamp",
+			"x": 38,
+			"y": 4,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "trigger",
+			"x": 8,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_f4_myfile",
+			"speaker": "TOBIN",
+			"lines": [
+				"A drawer with my name on it. Krall, T.",
+				"Re-hire status: pending.",
+				"They've already got a slot ready for me."
+			]
+		},
+		{
+			"type": "trigger",
+			"x": 32,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_f4_zfile",
+			"speaker": "TOBIN",
+			"lines": [
+				"Zaeden. His drawer's open. Empty.",
+				"NEAL, ZAEDEN. Status: asset absorbed. Personal effects returned.",
+				"They sent his things home. What did they keep?"
+			]
+		}
+	],
+	"enemies": [
+		{
+			"type": "agent",
+			"x": 20,
+			"y": 11
+		},
+		{
+			"type": "ghost",
+			"x": 36,
+			"y": 11,
+			"ghost": "neighbor",
+			"facing": -1
+		}
+	],
+	"spawners": [],
+	"doors": [
+		{
+			"side": "L",
+			"idx": 0,
+			"cx": 10,
+			"cy": 28,
+			"to": "f4_coldvault"
+		},
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 11,
+			"cy": 28,
+			"to": "f4_continuity"
+		}
+	],
+	"tiles": {
+		"width": 48,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"................................................",
+			"..............=====.........=====...............",
+			"................................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

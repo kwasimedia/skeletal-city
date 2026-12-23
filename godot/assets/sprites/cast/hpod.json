@@ -1,0 +1,22 @@
+{
+ "frame_w": 90,
+ "frame_h": 84,
+ "anchor": [
+  45,
+  75
+ ],
+ "scale": 3,
+ "anims": {
+  "spin": {
+   "start": 0,
+   "count": 8,
+   "pts": {}
+  },
+  "open": {
+   "start": 8,
+   "count": 3,
+   "pts": {}
+  }
+ },
+ "cols": 11
+}

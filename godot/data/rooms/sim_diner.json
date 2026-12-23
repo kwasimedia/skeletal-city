@@ -1,0 +1,106 @@
+{
+ "id": "sim_diner",
+ "name": "Mae's All-Night",
+ "area": "sim",
+ "floor": 3,
+ "gx": 6,
+ "gy": 20,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "sim_diner",
+ "props": [],
+ "enemies": [],
+ "spawners": [],
+ "doors": [],
+ "ents": [
+  {
+   "type": "npc",
+   "id": "npc_zaeden",
+   "sprite": "zaeden",
+   "x": 19.188,
+   "y": 13.0,
+   "speaker": "ZAEDEN",
+   "anim": "sit",
+   "facing": 1,
+   "facePlayer": false,
+   "front": [
+    [
+     310,
+     193,
+     18,
+     3
+    ]
+   ],
+   "talk": "zaeden_talk"
+  },
+  {
+   "type": "doorway",
+   "id": "diner_door",
+   "x": 2.62,
+   "y": 13,
+   "targetRoom": "sim_street",
+   "target": "street_diner"
+  },
+  {
+   "type": "trigger",
+   "x": 18.0,
+   "y": 9,
+   "w": 2,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_zaeden",
+   "speaker": "ZAEDEN",
+   "signal_lines": [2, 4, 6],
+   "lines": [
+    "@ZAEDEN: There he is. Sit down, Krall. Coffee's on me.",
+    "@TOBIN: I held your hand when you died, Zae. In Ward Nine.",
+    "@ZAEDEN: Then you remember the signal. Under the table.",
+    "@TOBIN: Two taps. Get out. We used it when the radios were down.",
+    "@ZAEDEN: Stay, Krall. Coffee's on me.",
+    "@TOBIN: You're still tapping.",
+    "@ZAEDEN: Stay, Krall. Coffee's on me.",
+    "@TOBIN: That voice keeps starting over. Your hand doesn't.",
+    "@ZAEDEN: So. You staying, Krall?"
+   ],
+   "choice": [
+    "STAY",
+    "LEAVE"
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 20.81,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_jukebox",
+   "speaker": "TOBIN",
+   "lines": [
+    "Mae always kicked this thing when the needle stuck.",
+    "Same four bars again. Even the scratch is in time."
+   ]
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

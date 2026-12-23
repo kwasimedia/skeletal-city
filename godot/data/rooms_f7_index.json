@@ -1,0 +1,112 @@
+[
+ {
+  "id": "f7_landing",
+  "name": "Storm Landing",
+  "area": "summit",
+  "floor": 7,
+  "gx": 0,
+  "gy": 42,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_stairwell",
+  "name": "Storm Lift",
+  "area": "summit",
+  "floor": 7,
+  "gx": 1,
+  "gy": 41,
+  "w": 1,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_catwalks",
+  "name": "Maintenance Catwalks",
+  "area": "summit",
+  "floor": 7,
+  "gx": 2,
+  "gy": 41,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_antechamber",
+  "name": "Systems Antechamber",
+  "area": "summit",
+  "floor": 7,
+  "gx": 4,
+  "gy": 41,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_servers",
+  "name": "Server Galleries",
+  "area": "summit",
+  "floor": 7,
+  "gx": 5,
+  "gy": 41,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_arbiter",
+  "name": "Arbiter's Gate",
+  "area": "summit",
+  "floor": 7,
+  "gx": 7,
+  "gy": 41,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_throne",
+  "name": "Control Throne",
+  "area": "summit",
+  "floor": 7,
+  "gx": 8,
+  "gy": 41,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_access",
+  "name": "Roof Access",
+  "area": "summit",
+  "floor": 7,
+  "gx": 9,
+  "gy": 40,
+  "w": 1,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_roof",
+  "name": "Helipad Rooftop",
+  "area": "summit",
+  "floor": 7,
+  "gx": 10,
+  "gy": 40,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f7_overlook",
+  "name": "The Overlook",
+  "area": "summit",
+  "floor": 7,
+  "gx": 12,
+  "gy": 40,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ }
+]

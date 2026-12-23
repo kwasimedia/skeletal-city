@@ -1,0 +1,196 @@
+{
+ "id": "gate",
+ "name": "Rain Gate",
+ "area": "gate",
+ "gx": 0,
+ "gy": 1,
+ "w": 2,
+ "h": 1,
+ "theme": "city",
+ "rain": true,
+ "rain_level": "medium",
+ "bg": "gate",
+ "stairs": [
+  {
+   "x": 28,
+   "y": 11,
+   "len": 4,
+   "dir": 1
+  }
+ ],
+ "props": [
+  {
+   "type": "lampPost",
+   "x": 416,
+   "y": 176,
+   "h": 58
+  },
+  {
+   "type": "lampPost",
+   "x": 656,
+   "y": 176,
+   "h": 58
+  },
+  {
+   "type": "sign",
+   "x": 514,
+   "y": 10,
+   "text": "SKELETAL",
+   "col": "#ff3fd8",
+   "hang": true
+  },
+  {
+   "type": "sign",
+   "x": 384,
+   "y": 64,
+   "text": "OSTRANDER-KIEL",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "sign",
+   "x": 678,
+   "y": 64,
+   "text": "KIEL",
+   "col": "#ffa040",
+   "vertical": true
+  },
+  {
+   "type": "sign",
+   "x": 224,
+   "y": 80,
+   "text": "24H",
+   "col": "#ffa040"
+  },
+  {
+   "type": "holo",
+   "x": 288,
+   "y": 48,
+   "w": 40,
+   "h": 34,
+   "col": "#38f4ff",
+   "face": true
+  },
+  {
+   "type": "holo",
+   "x": 56,
+   "y": 96,
+   "w": 52,
+   "h": 12,
+   "col": "#ff3fd8",
+   "text": "MAINT"
+  },
+  {
+   "type": "glow",
+   "x": 312,
+   "y": 192,
+   "col": "#38f4ff",
+   "r": 50
+  },
+  {
+   "type": "vent",
+   "x": 480,
+   "y": 176
+  }
+ ],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 30.6,
+   "y": 9.0,
+   "drop": "sub:dagger",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "lamp",
+   "x": 35.5,
+   "y": 9,
+   "chain": 6,
+   "drop": "cell5",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "lamp",
+   "x": 9.5,
+   "y": 8.6,
+   "drop": "cell",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "hazard",
+   "x": 17,
+   "y": 12,
+   "w": 6,
+   "h": 1
+  },
+  {
+   "type": "barrier",
+   "x": 16,
+   "y": 8,
+   "h": 3,
+   "flag": "gate_seal"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "drone",
+   "x": 34,
+   "y": 4
+  },
+  {
+   "type": "drone",
+   "x": 43,
+   "y": 5.5
+  },
+  {
+   "type": "revenant",
+   "x": 37,
+   "y": 11,
+   "rise": true
+  },
+  {
+   "type": "revenant",
+   "x": 45,
+   "y": 11
+  }
+ ],
+ "start": {
+  "x": 27,
+  "y": 11
+ },
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "...........................................GGGGG",
+   "...........................................GGGGG",
+   "FF.........................................GGGGG",
+   "FF..........................................GGGG",
+   "FFF.........................................GGGG",
+   "FFF.........................................GGGG",
+   "FFF.........................................GGGG",
+   "FFF.............................SSSSSSS.....GGGG",
+   "FFF.............................................",
+   "FFF.............................................",
+   "FFF.............................................",
+   "FFBBBBBBBB....BBB......BBBBBBBBBBBBBBBBBBBBBBBBB",
+   "FFBBBBBBBB....BBB......BBBBBBBBBBBBBBBBBBBBBBBBB",
+   "FFBBBBBBBB==..BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+  ]
+ },
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 1,
+   "cy": 1,
+   "to": "atrium"
+  },
+  {
+   "side": "B",
+   "idx": 0,
+   "cx": 0,
+   "cy": 1,
+   "to": "cache"
+  }
+ ]
+}

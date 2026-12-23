@@ -1,0 +1,97 @@
+{
+ "id": "f5_pool",
+ "name": "Assistant Pool",
+ "area": "executive",
+ "floor": 5,
+ "gx": 2,
+ "gy": 24,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_pool",
+ "props": [],
+ "ents": [
+  {
+   "type": "save",
+   "x": 11.3,
+   "y": 11
+  },
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "trigger",
+   "x": 17,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_successor",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: These assistants share one terminal. I can read the board's memos from here.",
+    "@NORCANA: 'Successor project: delayed again. Host drain still above tolerance.'",
+    "@NORCANA: 'S. Ostrander requests a contractor. Former tower guard preferred.'",
+    "@TOBIN: Former tower guard. She didn't pick me by accident."
+   ]
+  },
+  {
+   "type": "svclift",
+   "id": "svc_f5",
+   "x": 12.9,
+   "y": 11,
+   "floor": 5
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 2,
+   "cy": 24,
+   "to": "f5_arrival"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 2,
+   "cy": 24,
+   "to": "f5_garden"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "......====....====......",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

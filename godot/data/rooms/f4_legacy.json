@@ -1,0 +1,158 @@
+{
+	"id": "f4_legacy",
+	"name": "Founder's Legacy Hall",
+	"area": "archive",
+	"floor": 4,
+	"gx": 5,
+	"gy": 28,
+	"w": 3,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f4_legacy",
+	"props": [
+		{
+			"type": "sign",
+			"x": 420,
+			"y": 52,
+			"text": "EVERY EMPLOYEE REMEMBERED",
+			"col": "#ffa040",
+			"icon": "logo"
+		},
+		{
+			"type": "sign",
+			"x": 980,
+			"y": 52,
+			"text": "COLD VAULT",
+			"col": "#5ab8ff",
+			"icon": "right"
+		}
+	],
+	"ents": [
+		{
+			"type": "lamp",
+			"x": 8,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "lamp",
+			"x": 36,
+			"y": 3,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "lamp",
+			"x": 66,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#4ab0ff"
+		},
+		{
+			"type": "item",
+			"x": 58.5,
+			"y": 5.5,
+			"kind": "item",
+			"id": "archivist_band",
+			"flag": "got_f4_relic"
+		},
+		{
+			"type": "item",
+			"x": 32.5,
+			"y": 7.6,
+			"kind": "sub",
+			"id": "stasis",
+			"flag": "got_sub_stasis"
+		},
+		{
+			"type": "trigger",
+			"x": 24,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_f4_timeline",
+			"speaker": "TOBIN",
+			"lines": [
+				"The founder's whole life on a wall. Born. Built the tower. Died.",
+				"And after the date he died, one more entry.",
+				"Legacy Continuity Program. Phase One: complete."
+			]
+		},
+		{
+			"type": "trigger",
+			"x": 44,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_f4_animatronic",
+			"speaker": "TOBIN",
+			"lines": [
+				"The welcome figure. They used to switch it on for school tours.",
+				"Cables run out of its back and down into the floor.",
+				"@AUGMENT: There's current in those cables. It isn't off. It's waiting."
+			]
+		}
+	],
+	"enemies": [
+		{
+			"type": "agent",
+			"x": 20,
+			"y": 11
+		},
+		{
+			"type": "ghost",
+			"x": 40,
+			"y": 11,
+			"ghost": "vendor",
+			"facing": 1
+		},
+		{
+			"type": "archdrone",
+			"x": 48,
+			"y": 4
+		}
+	],
+	"spawners": [],
+	"doors": [
+		{
+			"side": "L",
+			"idx": 0,
+			"cx": 5,
+			"cy": 28,
+			"to": "f4_reading"
+		},
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 7,
+			"cy": 28,
+			"to": "f4_coldvault"
+		}
+	],
+	"tiles": {
+		"width": 72,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP.......................................................====.........PP",
+			"........................................................................",
+			"............=====.............======................=====...............",
+			"........................................................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

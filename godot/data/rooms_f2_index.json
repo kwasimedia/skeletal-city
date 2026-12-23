@@ -1,0 +1,112 @@
+[
+ {
+  "id": "f2_intake",
+  "name": "Intake Concourse",
+  "area": "onboarding",
+  "floor": 2,
+  "gx": 0,
+  "gy": 12,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_suites",
+  "name": "Onboarding Suites",
+  "area": "onboarding",
+  "floor": 2,
+  "gx": 3,
+  "gy": 12,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_sorting",
+  "name": "Sorting Line",
+  "area": "onboarding",
+  "floor": 2,
+  "gx": 5,
+  "gy": 12,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_lockers",
+  "name": "Staff Lockers",
+  "area": "staff",
+  "floor": 2,
+  "gx": 8,
+  "gy": 12,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_payroll",
+  "name": "Payroll Office",
+  "area": "staff",
+  "floor": 2,
+  "gx": 8,
+  "gy": 11,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_processing",
+  "name": "Processing Hall",
+  "area": "processing",
+  "floor": 2,
+  "gx": 6,
+  "gy": 13,
+  "w": 3,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_podbay",
+  "name": "Pod Bay",
+  "area": "processing",
+  "floor": 2,
+  "gx": 4,
+  "gy": 14,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_racks",
+  "name": "Dormant Racks",
+  "area": "assembly",
+  "floor": 2,
+  "gx": 2,
+  "gy": 14,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_shaft",
+  "name": "Assembly Shaft",
+  "area": "assembly",
+  "floor": 2,
+  "gx": 1,
+  "gy": 13,
+  "w": 1,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f2_chamber",
+  "name": "Assembly Chamber",
+  "area": "assembly",
+  "floor": 2,
+  "gx": 0,
+  "gy": 13,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ }
+]

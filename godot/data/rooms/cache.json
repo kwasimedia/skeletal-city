@@ -1,0 +1,87 @@
+{
+ "id": "cache",
+ "name": "Maintenance Cache",
+ "area": "catacombs",
+ "gx": 0,
+ "gy": 2,
+ "w": 1,
+ "h": 1,
+ "theme": "catacomb",
+ "bg": "catacombs",
+ "props": [
+  {
+   "type": "sign",
+   "x": 48,
+   "y": 126,
+   "text": "CACHE 07",
+   "col": "#ffa040"
+  }
+ ],
+ "ents": [
+  {
+   "type": "altar",
+   "x": 17,
+   "y": 11
+  },
+  {
+   "type": "item",
+   "id": "arc_chain",
+   "x": 17,
+   "y": 9.6,
+   "flag": "got_arcchain"
+  },
+  {
+   "type": "item",
+   "kind": "guard_id",
+   "x": 10,
+   "y": 10.3,
+   "flag": "got_guard_id"
+  },
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 9.3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "lamp",
+   "x": 21,
+   "y": 9.3,
+   "style": "conduit",
+   "drop": "cell",
+   "col": "#ffa040"
+  }
+ ],
+ "enemies": [],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "FFFFFFFFFF....FFFFFFFFFF",
+   "FFFFFFFFFF==..FFFFFFFFFF",
+   "FFFFFFFFFF....FFFFFFFFFF",
+   "FFFFFFFFFF..==FFFFFFFFFF",
+   "FFFFFFFFFF....FFFFFFFFFF",
+   "FFFFFFFFFF==..FFFFFFFFFF",
+   "FFFFFFFFFF....FFFFFFFFFF",
+   "FF..........==........FF",
+   "FF....................FF",
+   "FF........==..........FF",
+   "FF....................FF",
+   "FFFFFFFFFFFFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFF"
+  ]
+ },
+ "doors": [
+  {
+   "side": "T",
+   "idx": 0,
+   "cx": 0,
+   "cy": 2,
+   "to": "gate"
+  }
+ ]
+}

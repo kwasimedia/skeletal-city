@@ -1,0 +1,32 @@
+{
+ "id":"sump","name":"Blackwater Sump","area":"catacombs",
+ "gx":4,"gy":4,"w":1,"h":1,"theme":"catacomb","bg":"catacombs",
+ "stairs":[],"props":[],
+ "water":{"y":10.6,"amp":0.55,"period":8},
+ "dark":[{"x":4,"y":0,"w":16,"h":14}],
+ "ents":[
+  {"type":"setpiece","tex":"sump_exit","x":43,"y":176},
+  {"type":"doorway","id":"sump_out","x":4,"y":11,"targetRoom":"catacombs","target":"sump_in"},
+  {"type":"lamp","x":9,"y":6.7,"chain":70,"drop":"cell5"},
+  {"type":"lamp","x":15,"y":5,"chain":46,"drop":"hp"},
+  {"type":"item","id":"coolant","x":20,"y":5.6,"flag":"sump_charm"}
+ ],
+ "enemies":[],
+ "tiles":{"width":24,"height":14,"rows":[
+  "FFFFFFFFFFFFFFFFFFFFFFFF",
+  "FFFFFFFFFFFFFFFFFFFFFFFF",
+  "FF....................FF",
+  "FF....................FF",
+  "FF....................FF",
+  "FF....................FF",
+  "FF....................FF",
+  "FF...............FFFFFFF",
+  "FF............FFFFFFFFFF",
+  "FF.........FFFFFFFFFFFFF",
+  "FF......FFFFFFFFFFFFFFFF",
+  "FFFFFFFFFFFFFFFFFFFFFFFF",
+  "FFFFFFFFFFFFFFFFFFFFFFFF",
+  "FFFFFFFFFFFFFFFFFFFFFFFF"
+ ]},
+ "doors":[]
+}

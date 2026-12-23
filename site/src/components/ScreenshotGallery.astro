@@ -1,0 +1,422 @@
+---
+import { href } from '../lib/site';
+
+interface Shot {
+  src: string;
+  alt: string;
+  title: string;
+  meta: string;
+  span?: 'wide' | 'full';
+}
+
+interface Props {
+  shots: Shot[];
+}
+
+const { shots } = Astro.props;
+---
+<div class="gallery">
+  {
+    shots.map((shot, index) => (
+      <a
+        class:list={['shot', shot.span ? `shot--${shot.span}` : '']}
+        href={href(shot.src)}
+        data-lightbox
+        data-title={shot.title}
+        data-meta={shot.meta}
+        aria-label={`Open screenshot: ${shot.title}`}
+      >
+        <img src={href(shot.src)} alt={shot.alt} loading="lazy" decoding="async" />
+        <span class="shot__veil" aria-hidden="true"></span>
+        <span class="shot__caption">
+          <span class="shot__index">{String(index + 1).padStart(2, '0')}</span>
+          <span class="shot__text">
+            <strong>{shot.title}</strong>
+            <small>{shot.meta}</small>
+          </span>
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M5.5 2.5h8v8M13.5 2.5 2.5 13.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+          </svg>
+        </span>
+      </a>
+    ))
+  }
+</div>
+
+<dialog class="lightbox" data-lightbox-dialog aria-label="Screenshot viewer">
+  <div class="lightbox__frame">
+    <figure class="lightbox__figure">
+      <img class="lightbox__image" data-lightbox-image alt="" />
+      <figcaption class="lightbox__caption">
+        <span data-lightbox-title></span>
+        <span data-lightbox-meta></span>
+        <span class="lightbox__count" data-lightbox-count></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close screenshot viewer">
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <path d="m3 3 14 14M17 3 3 17" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </svg>
+    </button>
+    <button class="lightbox__arrow lightbox__arrow--prev" type="button" data-lightbox-prev aria-label="Previous screenshot">
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M12.5 3.5 6 10l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </svg>
+    </button>
+    <button class="lightbox__arrow lightbox__arrow--next" type="button" data-lightbox-next aria-label="Next screenshot">
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <path d="m7.5 3.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+      </svg>
+    </button>
+  </div>
+</dialog>
+
+<style>
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: clamp(10px, 1.3vw, 16px);
+  }
+
+  .shot {
+    position: relative;
+    grid-column: span 4;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--line);
+    background: var(--bg-deep);
+    color: var(--text);
+    text-decoration: none;
+    isolation: isolate;
+    transition:
+      border-color 180ms ease,
+      transform 260ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .shot--wide {
+    grid-column: span 8;
+  }
+
+  .shot--full {
+    grid-column: 1 / -1;
+  }
+
+  .shot::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border: 1px solid transparent;
+    pointer-events: none;
+    transition: border-color 180ms ease;
+  }
+
+  .shot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition:
+      transform 600ms cubic-bezier(0.2, 0.65, 0.3, 1),
+      filter 400ms ease;
+  }
+
+  .shot__veil {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      linear-gradient(180deg, transparent 36%, rgba(4, 4, 11, 0.16) 54%, rgba(4, 4, 11, 0.9) 100%),
+      linear-gradient(90deg, rgba(4, 4, 11, 0.16), transparent 38%);
+    transition: opacity 220ms ease;
+  }
+
+  .shot__caption {
+    position: absolute;
+    right: clamp(0.8rem, 1.6vw, 1.25rem);
+    bottom: clamp(0.7rem, 1.5vw, 1.15rem);
+    left: clamp(0.8rem, 1.6vw, 1.25rem);
+    z-index: 3;
+    display: flex;
+    align-items: flex-end;
+    gap: 0.7rem;
+  }
+
+  .shot__index {
+    color: var(--cyan);
+    font-family: var(--font-pixel);
+    font-size: 0.55rem;
+    line-height: 1.9;
+  }
+
+  .shot__text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+    margin-right: auto;
+  }
+
+  .shot__text strong {
+    overflow: hidden;
+    font-family: var(--font-display);
+    font-size: clamp(1.08rem, 1.9vw, 1.52rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.03em;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .shot__text small {
+    overflow: hidden;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: clamp(0.54rem, 0.78vw, 0.66rem);
+    line-height: 1.5;
+    letter-spacing: 0.025em;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .shot__caption svg {
+    flex: 0 0 auto;
+    width: 1rem;
+    height: 1rem;
+    margin-bottom: 0.2rem;
+    color: var(--cyan);
+    opacity: 0.7;
+    transition:
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+
+  .shot:hover {
+    border-color: rgba(var(--cyan-rgb), 0.5);
+    transform: translateY(-3px);
+  }
+
+  .shot:hover::after {
+    border-color: rgba(var(--cyan-rgb), 0.22);
+  }
+
+  .shot:hover img {
+    filter: saturate(1.08);
+    transform: scale(1.035);
+  }
+
+  .shot:hover .shot__caption svg {
+    opacity: 1;
+    transform: translate(2px, -2px);
+  }
+
+  .lightbox {
+    width: min(1240px, 94vw);
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    overflow: visible;
+  }
+
+  .lightbox::backdrop {
+    background: rgba(3, 3, 9, 0.93);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .lightbox__frame {
+    position: relative;
+  }
+
+  .lightbox__figure {
+    margin: 0;
+    border: 1px solid var(--line-strong);
+    background: var(--bg-deep);
+    box-shadow: 0 30px 100px rgba(0, 0, 0, 0.65);
+  }
+
+  .lightbox__image {
+    width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    background: #020207;
+  }
+
+  .lightbox__caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.75rem;
+    padding: 0.9rem 1rem;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+  }
+
+  .lightbox__caption [data-lightbox-title] {
+    color: var(--text);
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+
+  .lightbox__count {
+    margin-left: auto;
+    color: var(--faint);
+  }
+
+  .lightbox__close,
+  .lightbox__arrow {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--line-strong);
+    background: rgba(7, 6, 15, 0.86);
+    color: var(--text);
+    cursor: pointer;
+    transition:
+      color 160ms ease,
+      border-color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .lightbox__close:hover,
+  .lightbox__arrow:hover {
+    border-color: var(--cyan);
+    background: var(--bg);
+    color: var(--cyan);
+  }
+
+  .lightbox__close {
+    top: -46px;
+    right: 0;
+    width: 36px;
+    height: 36px;
+  }
+
+  .lightbox__arrow {
+    top: 50%;
+    width: 44px;
+    height: 54px;
+    transform: translateY(-50%);
+  }
+
+  .lightbox__arrow--prev {
+    left: -58px;
+  }
+
+  .lightbox__arrow--next {
+    right: -58px;
+  }
+
+  .lightbox__close svg,
+  .lightbox__arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  @media (max-width: 1100px) {
+    .lightbox__arrow--prev {
+      left: 10px;
+    }
+
+    .lightbox__arrow--next {
+      right: 10px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .shot,
+    .shot--wide {
+      grid-column: span 6;
+    }
+
+    .shot--wide {
+      grid-column: 1 / -1;
+    }
+
+    .shot--full {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .shot {
+      grid-column: 1 / -1;
+    }
+
+    .lightbox__arrow {
+      top: auto;
+      bottom: -8px;
+      width: 38px;
+      height: 42px;
+      transform: translateY(100%);
+    }
+
+    .lightbox__arrow--prev {
+      left: 0;
+    }
+
+    .lightbox__arrow--next {
+      right: 0;
+    }
+  }
+</style>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('[data-lightbox-dialog]');
+  if (dialog && typeof dialog.showModal === 'function') {
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-lightbox]'));
+    const image = dialog.querySelector<HTMLImageElement>('[data-lightbox-image]');
+    const title = dialog.querySelector<HTMLElement>('[data-lightbox-title]');
+    const meta = dialog.querySelector<HTMLElement>('[data-lightbox-meta]');
+    const count = dialog.querySelector<HTMLElement>('[data-lightbox-count]');
+    let current = 0;
+
+    const show = (index: number) => {
+      current = (index + links.length) % links.length;
+      const link = links[current];
+      const thumb = link.querySelector('img');
+      if (image) {
+        image.src = link.href;
+        image.alt = thumb?.alt ?? '';
+      }
+      if (title) title.textContent = link.dataset.title ?? '';
+      if (meta) meta.textContent = link.dataset.meta ?? '';
+      if (count) count.textContent = `${String(current + 1).padStart(2, '0')} / ${String(links.length).padStart(2, '0')}`;
+    };
+
+    links.forEach((link, index) => {
+      link.addEventListener('click', (event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(index);
+        dialog.showModal();
+      });
+    });
+
+    dialog.querySelector('[data-lightbox-close]')?.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-lightbox-prev]')?.addEventListener('click', () => show(current - 1));
+    dialog.querySelector('[data-lightbox-next]')?.addEventListener('click', () => show(current + 1));
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') show(current - 1);
+      if (event.key === 'ArrowRight') show(current + 1);
+    });
+    dialog.addEventListener('close', () => {
+      if (image) image.removeAttribute('src');
+    });
+  }
+</script>

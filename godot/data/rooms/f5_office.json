@@ -1,0 +1,118 @@
+{
+ "id": "f5_office",
+ "name": "Sereya's Office",
+ "area": "executive",
+ "floor": 5,
+ "gx": 11,
+ "gy": 24,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_office",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "npc",
+   "id": "npc_sereya",
+   "sprite": "sereya",
+   "x": 15.0,
+   "y": 11,
+   "speaker": "SEREYA",
+   "anim": "idle",
+   "facing": -1,
+   "facePlayer": true,
+   "talk": "sereya_talk",
+   "hideIf": "sereya_left"
+  },
+  {
+   "type": "trigger",
+   "x": 6,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_sereya",
+   "speaker": "SEREYA",
+   "hideIf": "sereya_left",
+   "lines": [
+    "@SEREYA: Mr. Krall. You came up the hard way. Good. Nobody on this floor will believe I let you in.",
+    "@TOBIN: So you're the one clearing my road. The cameras. The doors.",
+    "@SEREYA: My father built this tower to live forever. The board keeps him plugged in because it keeps them in their chairs.",
+    "@SEREYA: Charlez Kerambrun holds the override. Take it from her. Then go up and end him.",
+    "@TOBIN: And after that?",
+    "@SEREYA: After that, the tower belongs to whoever's left standing. I'd like it to be the people in it.",
+    "@NORCANA: Krall... she's telling the truth about her father. I can't tell what she's leaving out."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 10,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_portrait",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Sereya Ostrander's office. Her father hung his portrait over her desk.",
+    "@NORCANA: She's smiling in it. Eight years old.",
+    "@TOBIN: And now she's hiring contractors to go after him.",
+    "@NORCANA: Her terminal logs one outgoing message: 'He's on Leadership. Let him through.'"
+   ]
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 11,
+   "cy": 24,
+   "to": "f5_collection"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 11,
+   "cy": 24,
+   "to": "f5_security"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

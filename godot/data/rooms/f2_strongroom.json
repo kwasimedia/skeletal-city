@@ -1,0 +1,30 @@
+{
+ "id":"f2_strongroom","name":"Executive Strongroom","area":"staff","floor":2,
+ "gx":10,"gy":11,"w":1,"h":1,"theme":"relay","bg":"f5_collection",
+ "stairs":[],"props":[],"spawners":[],"enemies":[],
+ "ents":[
+  {"type":"item","id":"dividend_band","x":12,"y":9.25,"flag":"got_dividend_band"},
+  {"type":"trigger","action":"lore","flag":"lore_black_ledger","speaker":"BLACK LEDGER",
+   "requiresFlag":"ledger_audit","x":17,"y":8,"w":4,"h":3,
+   "lines":["PRIVATE MANDATE / CHARLEZ. Keep the payments in the names of the original crew. No death certificates.",
+    "If a family contests the charges, put them through to the voice archive. A call from home settles most disputes.",
+    "@TOBIN: Ward Nine. Those calls were coming from upstairs."]}
+ ],
+ "doors":[{"side":"L","idx":0,"cx":10,"cy":11,"to":"f2_accounts"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "......................PP",
+  "......................PP",
+  "......................PP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

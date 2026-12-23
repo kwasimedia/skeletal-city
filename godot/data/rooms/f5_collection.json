@@ -1,0 +1,112 @@
+{
+ "id": "f5_collection",
+ "name": "Private Collection",
+ "area": "executive",
+ "floor": 5,
+ "gx": 9,
+ "gy": 24,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_collection",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 24,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 42,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "trigger",
+   "x": 22,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_helmet",
+   "speaker": "TOBIN",
+   "lines": [
+    "@TOBIN: That's my helmet. My jacket.",
+    "@NORCANA: Plaque reads 'Tower Guard, District Nine. Acquired.'",
+    "@TOBIN: They put me behind glass with a gold pen and a shovel.",
+    "@NORCANA: To them you're a souvenir, Krall. Something they won."
+   ]
+  },
+  {
+   "type": "item",
+   "x": 17.5,
+   "y": 4.5,
+   "kind": "item",
+   "id": "coat_ward9",
+   "flag": "got_coat_ward9"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "liquidator",
+   "x": 13,
+   "y": 11
+  },
+  {
+   "type": "concierge",
+   "x": 31,
+   "y": 4
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 9,
+   "cy": 24,
+   "to": "f5_trading"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 10,
+   "cy": 24,
+   "to": "f5_office"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP..............====............====..........PP",
+   "PP............................................PP",
+   "........=====.......................=====.......",
+   "................................................",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

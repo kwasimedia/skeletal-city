@@ -1,0 +1,141 @@
+{
+	"id": "f2_racks",
+	"name": "Dormant Racks",
+	"area": "assembly",
+	"floor": 2,
+	"gx": 2,
+	"gy": 14,
+	"w": 2,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f2_assembly",
+	"props": [
+		{
+			"type": "sign",
+			"x": 138,
+			"y": 52,
+			"text": "SHAFT",
+			"col": "#38f4ff",
+			"icon": "left"
+		},
+		{
+			"type": "sign",
+			"x": 595,
+			"y": 52,
+			"text": "POD BAY",
+			"col": "#38f4ff",
+			"icon": "right"
+		}
+	],
+	"ents": [
+		{
+			"type": "lamp",
+			"x": 6,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#38e0d0"
+		},
+		{
+			"type": "lamp",
+			"x": 41,
+			"y": 4,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#38e0d0"
+		},
+		{
+			"type": "trigger",
+			"x": 22,
+			"y": 2,
+			"w": 3,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_remember",
+			"speaker": "CREW MEMBER",
+			"lines": [
+				"...you. You walked the night shift. Ward Nine.",
+				"I had a name. I had a... it's in the pod. They keep it in the pod.",
+				"Go up. Past the arms. The one who called you here, they're not... they're not..."
+			]
+		},
+		{
+			"type": "item",
+			"x": 32,
+			"y": 7.6,
+			"kind": "sub",
+			"id": "rivet",
+			"flag": "got_sub_rivet"
+		}
+	],
+	"enemies": [
+		{
+			"type": "drudge",
+			"x": 10,
+			"y": 11
+		},
+		{
+			"type": "drudge",
+			"x": 20,
+			"y": 11,
+			"rise": true
+		},
+		{
+			"type": "drudge",
+			"x": 36,
+			"y": 11,
+			"rise": true
+		},
+		{
+			"type": "tagdrone",
+			"x": 26,
+			"y": 4
+		}
+	],
+	"spawners": [
+		{
+			"type": "drudge",
+			"y": 11,
+			"x0": 4,
+			"x1": 44,
+			"max": 3,
+			"every": 120
+		}
+	],
+	"doors": [
+		{
+			"side": "L",
+			"idx": 0,
+			"cx": 2,
+			"cy": 14,
+			"to": "f2_shaft"
+		},
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 3,
+			"cy": 14,
+			"to": "f2_podbay"
+		}
+	],
+	"tiles": {
+		"width": 48,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"................................................",
+			"..............=====...........=====.............",
+			"................................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

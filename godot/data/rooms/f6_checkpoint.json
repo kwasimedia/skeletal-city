@@ -1,0 +1,81 @@
+{
+ "id": "f6_checkpoint",
+ "name": "Checkpoint",
+ "area": "core",
+ "floor": 6,
+ "gx": 9,
+ "gy": 35,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_cooling",
+ "props": [],
+ "ents": [
+  {
+   "type": "save",
+   "x": 12,
+   "y": 11
+  },
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 18,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "svclift",
+   "id": "svc_f6",
+   "x": 15.5,
+   "y": 11,
+   "floor": 6
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 9,
+   "cy": 35,
+   "to": "f6_vault"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 9,
+   "cy": 35,
+   "to": "f6_antechamber"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

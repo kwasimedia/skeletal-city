@@ -1,0 +1,141 @@
+{
+ "id": "f5_trading",
+ "name": "Trading Floor",
+ "area": "executive",
+ "floor": 5,
+ "gx": 6,
+ "gy": 24,
+ "w": 3,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_trading",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 10,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 30,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 46,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 62,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "trigger",
+   "x": 34,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_map",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: That map is the whole city, priced by the minute.",
+    "@NORCANA: Red means the board is betting against a district. District Nine has been red for eleven years.",
+    "@TOBIN: They're shorting people."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 57,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_yield",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: This desk is still logged in. Contracts on host bodies, traded like grain.",
+    "@NORCANA: The column header says 'yield per tenant'.",
+    "@TOBIN: Tenants. That's what they call us."
+   ]
+  },
+  {
+   "type": "item",
+   "x": 65.5,
+   "y": 3.5,
+   "kind": "item",
+   "id": "exec_wire",
+   "flag": "got_exec_wire"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "aide",
+   "x": 16,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "liquidator",
+   "x": 39,
+   "y": 11
+  },
+  {
+   "type": "concierge",
+   "x": 58,
+   "y": 4
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":0,"cx":6,"cy":24,"to":"f5_clearing"},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 6,
+   "cy": 24,
+   "to": "f5_garden"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 8,
+   "cy": 24,
+   "to": "f5_collection"
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPP....PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPP....PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP..............................................................====..PP",
+   "PP..................=====...................=====.....................PP",
+   "PP....................................................................PP",
+   "........======..........................................======..........",
+   "........................................................................",
+   "........................................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

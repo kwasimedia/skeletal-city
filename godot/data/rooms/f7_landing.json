@@ -1,0 +1,83 @@
+{
+ "id": "f7_landing",
+ "name": "Storm Landing",
+ "area": "summit",
+ "floor": 7,
+ "gx": 0,
+ "gy": 42,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_ascent",
+ "props": [],
+ "ents": [
+  {
+   "type": "save",
+   "x": 12,
+   "y": 11
+  },
+  {
+   "type": "lamp",
+   "x": 18,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 8,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_arrive",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: The sim is down, Krall. Every screen in the city just went dark.",
+    "@TOBIN: And her?",
+    "@NORCANA: Sereya's going up. The real control system is near the top. If she plugs in, she IS the city."
+   ]
+  },
+  {
+   "type": "svclift",
+   "id": "svc_f7",
+   "x": 8.8,
+   "y": 11,
+   "floor": 7
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 0,
+   "cy": 42,
+   "to": "f7_stairwell"
+  }
+ ],
+ "wake_x": 64,
+ "wake_y": 176,
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP......................",
+   "PP......................",
+   "PP......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

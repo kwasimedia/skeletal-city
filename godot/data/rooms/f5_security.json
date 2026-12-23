@@ -1,0 +1,142 @@
+{
+ "id": "f5_security",
+ "name": "Security Suite",
+ "area": "executive",
+ "floor": 5,
+ "gx": 12,
+ "gy": 24,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_security",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 24,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 42,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "detail_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "detail_shutter_r",
+   "x": 46,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 5,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_cameras",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: A panic room. Every camera on the floor feeds into this wall.",
+    "@NORCANA: Somebody looped the boardroom feed an hour ago. Same login as the badge slot. Ostrander, S.",
+    "@TOBIN: She blinded them so I could walk in.",
+    "@NORCANA: Or so nobody would see what happens when you do.",
+    "@NORCANA: Two heat signatures by the far wall. Her detail. They don't need cameras."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 11,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "detail",
+   "flag": "detail_dead"
+  },
+  {
+   "type": "item",
+   "x": 19.5,
+   "y": 4.5,
+   "kind": "item",
+   "id": "board_ring",
+   "flag": "got_board_ring"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "ndegwa",
+   "x": 33,
+   "y": 11,
+   "facing": -1,
+   "skipIf": "detail_dead"
+  },
+  {
+   "type": "issa",
+   "x": 38,
+   "y": 11,
+   "facing": -1,
+   "skipIf": "detail_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 12,
+   "cy": 24,
+   "to": "f5_office"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 13,
+   "cy": 24,
+   "to": "f5_boardroom"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP................====......====..............PP",
+   "PP............................................PP",
+   ".........=====.....................=====........",
+   "................................................",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "items": {
+  "whip_mk1": {
+   "name": "Mono-Whip Mk.I",
+   "slot": "weapon",
+   "atk": 6,
+   "len": 46,
+   "col": "#38f4ff",
+   "desc": "Standard-issue monofilament chain."
+  },
+  "whip_mk2": {
+   "name": "Mono-Whip Mk.II",
+   "slot": "weapon",
+   "atk": 9,
+   "len": 60,
+   "col": "#9ff8ff",
+   "desc": "Extended filament. Longer reach."
+  },
+  "arc_chain": {
+   "name": "Arc Chain",
+   "slot": "weapon",
+   "atk": 15,
+   "len": 54,
+   "col": "#ffa040",
+   "desc": "Charged links. Heavy damage."
+  },
+  "coat_contractor": {
+   "name": "Contractor Rig",
+   "slot": "armor",
+   "def": 3,
+   "desc": "Segmented steel plates over a flight suit."
+  },
+  "coat_plated": {
+   "name": "Plated Duster",
+   "slot": "armor",
+   "def": 7,
+   "desc": "Coat lined with trooper plates."
+  },
+  "vestment": {
+   "name": "Choir Vestment",
+   "slot": "armor",
+   "def": 5,
+   "mp": 20,
+   "desc": "Woven conductor thread. +20 MP."
+  },
+  "signet": {
+   "name": "Toll Signet",
+   "slot": "acc",
+   "atk": 3,
+   "def": 2,
+   "desc": "Ostrander-Kiel executive ring."
+  },
+  "lumen": {
+   "name": "Lumen Lens",
+   "slot": "acc",
+   "def": 1,
+   "light": 1,
+   "desc": "Ocular implant. See in the dark."
+  },
+  "coolant": {
+   "name": "Coolant Charm",
+   "slot": "acc",
+   "swim": 1,
+   "night_vision": 1,
+   "desc": "No water slowdown. Clears all darkness."
+  },
+  "dividend_band": {
+   "name": "Dividend Band",
+   "slot": "acc",
+   "def": 3,
+   "cell_bonus": 2,
+   "desc": "+2 cells from every cell pickup."
+  },
+  "hypo": {
+   "name": "Med-Hypo",
+   "use": "hp",
+   "amt": 40,
+   "desc": "Restores 40 HP."
+  },
+  "tonic": {
+   "name": "Neural Tonic",
+   "use": "mp",
+   "amt": 30,
+   "desc": "Restores 30 MP."
+  }
+ },
+ "subweapons": {
+  "dagger": {
+   "name": "Arc-Dagger",
+   "cost": 1,
+   "col": "#38f4ff"
+  },
+  "grenade": {
+   "name": "EMP Grenade",
+   "cost": 3,
+   "col": "#9cff6a"
+  },
+  "disc": {
+   "name": "Razor Disc",
+   "cost": 2,
+   "col": "#ff3fd8"
+  }
+ }
+}

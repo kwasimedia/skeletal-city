@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------------------
+# Local workspace — these folders are working material, not part of the repo.
+# ---------------------------------------------------------------------------
+/_work/
+/_sync/
+/art_src/
+/audio_src/
+/audio_backup/
+/build/
+/code_backup/
+/docs/
+/data/
+/src/
+/tools/
+/tools_f4/
+
+# Old HTML prototype and loose local files
+/index.html
+/play.html
+/Playtest.cmd
+/review_pack.zip
+/screenshot-rain-gate.png
+/drone_fx.gd
+
+# Secrets and local settings — never commit
+/api_key*.txt
+/eleven_api_key.txt
+**/api_key*.txt
+**/eleven_api_key.txt
+*.key
+*.pem
+*.p12
+.env
+.env.*
+
+# Godot editor cache, local test output and local-only dev tools
+/godot/tools/
+**/.godot/
+**/.shots/
+
+# Site dependencies, build output and the generated browser build
+**/node_modules/
+**/dist/
+**/.astro/
+/site/public/game/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

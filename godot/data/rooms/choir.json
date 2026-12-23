@@ -1,0 +1,93 @@
+{
+ "id": "choir",
+ "name": "Choir Loft",
+ "area": "boss",
+ "gx": 8,
+ "gy": 0,
+ "w": 1,
+ "h": 1,
+ "theme": "choir",
+ "bg": "choir",
+ "props": [],
+ "ents": [
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "boss_shutter",
+   "x": 2,
+   "y": 8,
+   "h": 3,
+   "openIf": "boss_dead"
+  },
+  {
+   "type": "trigger",
+   "x": 5,
+   "y": 2,
+   "w": 1,
+   "h": 9,
+   "action": "boss",
+   "flag": "boss_dead"
+  },
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 6,
+   "chain": 50,
+   "drop": "hp",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "lamp",
+   "x": 14,
+   "y": 6,
+   "chain": 50,
+   "drop": "cell5",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "teleport",
+   "x": 12,
+   "y": 11,
+   "id": "choir_lift",
+   "target": "f2_lift",
+   "targetRoom": "f2_intake",
+   "showIf": "boss_dead"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "choirmaster",
+   "x": 18,
+   "y": 7
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "................RRRRRRGG",
+   "................RRRRRRGG",
+   "................RRRRRRGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 8,
+   "cy": 0,
+   "to": "spire"
+  }
+ ]
+}

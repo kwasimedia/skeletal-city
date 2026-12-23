@@ -1,0 +1,32 @@
+{
+ "id":"f7_restricted","name":"Restricted Servers","area":"summit","floor":7,"gx":6,"gy":40,"w":1,"h":1,"theme":"relay","bg":"f7_systems",
+ "props":[],"stairs":[],"enemies":[],"spawners":[],
+ "ents":[
+  {"type":"laser","x":11,"y":6,"h":5,"emitter":"summit_emitter"},
+  {"type":"lamp","x":8,"y":9,"drop":"mp"},
+  {"type":"trigger","action":"lore","flag":"lore_vale","speaker":"S. OSTRANDER / PRIVATE LESSONS",
+   "x":6,"y":8,"w":3,"h":3,"lines":[
+    "Ilyra used to tap the count on the studio floor. On four, I had to be somewhere else.",
+    "Father had her movements recorded for the suit. She agreed to one lesson. He took twenty years.",
+    "I left her the only key to the rehearsal hall. She still lets me in. — S."
+   ]},
+  {"type":"sealed_pickup","kind":"item","id":"phase_cuff","x":4,"y":9.5,"flag":"got_phase_cuff","requiresFlag":"lore_vale"}
+ ],
+ "doors":[{"side":"L","idx":0,"cx":6,"cy":40,"to":"f7_rehearsal"},{"side":"B","idx":0,"cx":6,"cy":40,"to":"f7_servers"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP........PPP.........PP",
+  "PP........PPP.........PP",
+  "PP........PPP.........PP",
+  "PP........PPP.........PP",
+  "PP....................PP",
+  "PP....................PP",
+  "......................PP",
+  "......................PP",
+  "......................PP",
+  "PPPPPPPPPPPPPP...PPPPPPP",
+  "PPPPPPPPPPPPPP...PPPPPPP",
+  "PPPPPPPPPPPPPP===PPPPPPP"
+ ]}
+}

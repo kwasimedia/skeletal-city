@@ -1,0 +1,118 @@
+{
+ "id": "f5_boardroom",
+ "name": "Boardroom",
+ "area": "executive",
+ "floor": 5,
+ "gx": 14,
+ "gy": 24,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_boardroom",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 8,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 40,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "charlez_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "charlez_shutter_r",
+   "x": 46,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 6,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_board",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: The board meets as light. None of them are in the building.",
+    "@CHARLEZ: Mr. Krall. You walked through my garden.",
+    "@CHARLEZ: Sereya Ostrander thinks she can trade you for my chair. She can't. Nobody leaves this room with my badge.",
+    "@TOBIN: Then come take it back."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 14,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "charlez",
+   "flag": "charlez_dead"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "charlez",
+   "x": 32,
+   "y": 11,
+   "facing": -1,
+   "skipIf": "charlez_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 14,
+   "cy": 24,
+   "to": "f5_security"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 15,
+   "cy": 24,
+   "to": "f5_corelift"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "..........====....................====..........",
+   "................................................",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

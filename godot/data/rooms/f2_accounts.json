@@ -1,0 +1,37 @@
+{
+ "id":"f2_accounts","name":"Restricted Accounts","area":"staff","floor":2,
+ "gx":9,"gy":11,"w":1,"h":1,"theme":"relay","bg":"f5_trading",
+ "stairs":[],"props":[],
+ "ents":[
+  {"type":"doorway","id":"ledger_out","x":4,"y":11,"targetRoom":"f2_payroll","target":"ledger_in"},
+  {"type":"arc_fault","x":9,"y":11,"offset":0,"shutdown":"ledger_audit"},
+  {"type":"arc_fault","x":16,"y":11,"offset":90,"shutdown":"ledger_audit"},
+  {"type":"trigger","action":"lore","flag":"ledger_audit","speaker":"PAYROLL AUDIT",
+   "x":17.5,"y":8,"w":4,"h":3,
+   "lines":["ACCOUNT 09 / CREW DEPENDENTS. Wage payments have not come from Payroll since March.",
+    "Each deposit is a draw against the recipient's own coolant credit. The deduction appears on next month's utility bill.",
+    "Audit copy released. Local security suspended. Original signed mandate held in the strongroom."]}
+ ],
+ "enemies":[
+  {"type":"tagdrone","x":10,"y":5,"skipIf":"ledger_audit"},
+  {"type":"tagdrone","x":18,"y":6,"skipIf":"ledger_audit"}
+ ],
+ "spawners":[],
+ "doors":[{"side":"R","idx":0,"cx":9,"cy":11,"to":"f2_strongroom"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP......................",
+  "PP......................",
+  "PP......................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

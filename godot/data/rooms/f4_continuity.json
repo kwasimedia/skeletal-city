@@ -1,0 +1,102 @@
+{
+ "id": "f4_continuity",
+ "name": "Continuity Lab",
+ "area": "archive",
+ "floor": 4,
+ "gx": 12,
+ "gy": 28,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f4_lab",
+ "props": [],
+ "ents": [
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "proxy_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "proxy_shutter_r",
+   "x": 22,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 7,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "proxy",
+   "flag": "proxy_dead"
+  },
+  {
+   "type": "lamp",
+   "x": 3,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#4ab0ff"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#4ab0ff"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "proxy",
+   "x": 17,
+   "y": 11,
+   "facing": -1,
+   "skipIf": "proxy_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 12,
+   "cy": 28,
+   "to": "f4_consent"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 12,
+   "cy": 28,
+   "to": "f4_lift"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP...............====.PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

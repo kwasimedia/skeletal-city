@@ -1,0 +1,30 @@
+{
+ "id":"f7_rehearsal","name":"Rehearsal Hall","area":"summit","floor":7,"gx":5,"gy":40,"w":1,"h":1,"theme":"relay","bg":"f7_systems",
+ "props":[],"stairs":[],"spawners":[],
+ "enemies":[{"type":"vale","x":7,"y":11,"skipIf":"vale_down"}],
+ "ents":[
+  {"type":"sealed_pickup","kind":"item","id":"vale_step","x":4,"y":9.5,"flag":"got_vale_step","requiresFlag":"vale_down"},
+  {"type":"trigger","action":"lore","flag":"lore_last_lesson","requiresFlag":"vale_down","speaker":"ILYRA / LESSON 01",
+   "x":9,"y":8,"w":3,"h":3,"lines":[
+    "Sereya, you can copy every step I take. You can even make that machine take them for you.",
+    "But when the music stops, it cannot decide when to let someone go. That part is yours."
+   ]}
+ ],
+ "doors":[{"side":"R","idx":0,"cx":5,"cy":40,"to":"f7_restricted"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP......................",
+  "PP......................",
+  "PP......................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

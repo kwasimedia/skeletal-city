@@ -1,0 +1,32 @@
+{
+ "id":"f2_conveyor","name":"Upper Conveyor","area":"onboarding","floor":2,
+ "gx":6,"gy":11,"w":1,"h":1,"theme":"relay","bg":"f2_processing",
+ "stairs":[],"props":[],"spawners":[],"enemies":[],
+ "ents":[
+  {"type":"lamp","x":18,"y":7,"chain":80,"drop":"cell5"},
+  {"type":"trigger","action":"lore","flag":"lore_conveyor","speaker":"SORTING / NIGHT SHIFT",
+   "x":7.25,"y":8,"w":2.5,"h":3,"lines":[
+    "If a pod comes back with the same name twice, pull it off the line.",
+    "Don't open either one. Last night they both asked for the same little girl.",
+    "The foreman put them back on the belt."
+   ]}
+ ],
+ "doors":[{"side":"L","idx":0,"cx":6,"cy":11,"to":"f2_diverter"},
+          {"side":"B","idx":0,"cx":6,"cy":11,"to":"f2_sorting"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "......................PP",
+  "......................PP",
+  "......................PP",
+  "PPPPPPPPPP....PPPPPPPPPP",
+  "PPPPPPPPPP....PPPPPPPPPP",
+  "PPPPPPPPPP====PPPPPPPPPP"
+ ]}
+}

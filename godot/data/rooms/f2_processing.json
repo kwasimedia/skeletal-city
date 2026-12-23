@@ -1,0 +1,164 @@
+{
+ "id": "f2_processing",
+ "name": "Processing Hall",
+ "area": "processing",
+ "floor": 2,
+ "gx": 6,
+ "gy": 13,
+ "w": 3,
+ "h": 2,
+ "theme": "relay",
+ "bg": "f2_processing",
+ "props": [],
+ "ents": [
+  {"type":"breakwall","x":70,"y":22,"w":2,"h":3,"hidden":true,"mimic_dy":0,"flag":"processing_breach"},
+  {"type":"setpiece","tex":"flood_breach","x":1120,"y":400,"requiresFlag":"processing_breach"},
+  {
+   "type": "lift",
+   "x": 36,
+   "y": 25,
+   "y2": 11,
+   "w": 3,
+   "speed": 0.9
+  },
+  {
+   "type": "lamp",
+   "x": 48,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 20,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 62,
+   "y": 21,
+   "style": "conduit",
+   "drop": "cell",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 26,
+   "y": 16,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_processing",
+   "speaker": "TOBIN",
+   "lines": [
+    "They're asleep in there. Arms going in and out of the pods, fitting chrome.",
+    "Nobody's screaming. That's the worst part."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "drudge",
+   "x": 46,
+   "y": 11
+  },
+  {
+   "type": "drudge",
+   "x": 64,
+   "y": 11
+  },
+  {
+   "type": "drudge",
+   "x": 10,
+   "y": 11
+  },
+  {
+   "type": "tagdrone",
+   "x": 30,
+   "y": 6
+  },
+  {
+   "type": "tagdrone",
+   "x": 54,
+   "y": 16
+  },
+  {
+   "type": "tagdrone",
+   "x": 16,
+   "y": 20
+  }
+ ],
+ "spawners": [
+  {
+   "type": "drudge",
+   "y": 25,
+   "x0": 4,
+   "x1": 66,
+   "max": 3,
+   "every": 130
+  },
+  {
+   "type": "drudge",
+   "y": 11,
+   "x0": 42,
+   "x1": 70,
+   "max": 1,
+   "every": 220
+  }
+ ],
+ "doors": [
+  {"side":"R","idx":1,"cx":8,"cy":14,"to":"f2_flood","hidden":true},
+  {
+   "side": "L",
+   "idx": 1,
+   "cx": 6,
+   "cy": 14,
+   "to": "f2_podbay"
+  },
+  {
+   "side": "T",
+   "idx": 2,
+   "cx": 8,
+   "cy": 13,
+   "to": "f2_lockers"
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 28,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP....PP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP....PP",
+   "PP....................................................................PP",
+   "PP................................................................====PP",
+   "PP....................................................................PP",
+   "PP................................................................====PP",
+   "PP....................................................................PP",
+   "PP.............................................................=====..PP",
+   "PP....................................................................PP",
+   "PP..........................................................====......PP",
+   "PP....................................................................PP",
+   "PPPPPPPPPPPPPPPPPPPP....................PPPPPPPPPPPP====PPPPPPPPPPPPPPPP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................======..........................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP..........======............======......................======......PP",
+   "PP..........................................======....................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "........................................................................",
+   "........................................................................",
+   "........................................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

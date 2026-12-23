@@ -1,0 +1,135 @@
+{
+ "id": "f5_garden",
+ "name": "Sky Garden",
+ "area": "executive",
+ "floor": 5,
+ "gx": 3,
+ "gy": 24,
+ "w": 3,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_garden",
+ "props": [],
+ "ents": [
+  {"type":"anchor","x":5,"y":3,"arm":10,"latch":"garden_roof_open","hatch":"garden_roof","message":"CONSERVATORY LATCH RELEASED"},
+  {
+   "type": "lamp",
+   "x": 8,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 33,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 50,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 66,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "trigger",
+   "x": 12,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_koi",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Real soil. Real water. Hauled up past four floors of people drinking recycled.",
+    "@TOBIN: They've got koi.",
+    "@NORCANA: The koi have a better ration than District Nine."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 40,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_mist",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Those drones mist the trees every ninety seconds. Filtered rain, imported from the coast.",
+    "@NORCANA: The board's terminal logs say the garden is Charlez Kerambrun's. She walks here before every vote.",
+    "@TOBIN: Then she'll come through here again."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "aide",
+   "x": 26,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "concierge",
+   "x": 46,
+   "y": 5
+  },
+  {
+   "type": "aide",
+   "x": 62,
+   "y": 11,
+   "facing": -1
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":0,"cx":3,"cy":24,"to":"f5_conservatory","hidden":true},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 3,
+   "cy": 24,
+   "to": "f5_pool"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 5,
+   "cy": 24,
+   "to": "f5_trading"
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 14,
+  "rows": [
+   "PPPP..PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPP..PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP..................====..................====..................====..PP",
+   "PP....................................................................PP",
+   "...........=====.......................................=====............",
+   "..............................======....................................",
+   "........................................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id":"f5_audit","name":"Settlement Vault","area":"executive","floor":5,"gx":5,"gy":23,"w":1,"h":1,"theme":"relay","bg":"f5_boardroom",
+ "props":[],"stairs":[],"spawners":[],
+ "enemies":[{"type":"auditor","x":8,"y":11,"skipIf":"auditor_down"}],
+ "ents":[
+  {"type":"sealed_pickup","kind":"item","id":"audit_pin","x":4,"y":9.25,"flag":"got_audit_pin","requiresFlag":"auditor_down"}
+ ],
+ "doors":[{"side":"R","idx":0,"cx":5,"cy":23,"to":"f5_clearing"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP......................",
+  "PP......................",
+  "PP......................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

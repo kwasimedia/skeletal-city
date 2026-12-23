@@ -1,0 +1,98 @@
+{
+ "id": "f6_memorial",
+ "name": "Founder's Memorial",
+ "area": "core",
+ "floor": 6,
+ "gx": 1,
+ "gy": 36,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_memorial",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 12,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 36,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 14,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f6_memorial",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: A museum to one man. Every case is the same face, a year older.",
+    "@TOBIN: He built a shrine to himself and moved into it.",
+    "@NORCANA: One case is empty. The plaque glyph reads 'Now'."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "husk",
+   "x": 24,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "docent",
+   "x": 41,
+   "y": 11,
+   "facing": -1
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":0,"cx":1,"cy":36,"to":"f6_annex","hidden":true},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 1,
+   "cy": 36,
+   "to": "f6_landing"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 2,
+   "cy": 36,
+   "to": "f6_galleries"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPP...PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPP...PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP...=====....................................PP",
+   "PP.........................=====..............PP",
+   "................................................",
+   "....................======......................",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

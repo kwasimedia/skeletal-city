@@ -1,0 +1,120 @@
+{
+ "id": "f2_lockers",
+ "name": "Staff Lockers",
+ "area": "staff",
+ "floor": 2,
+ "gx": 8,
+ "gy": 12,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f2_staff",
+ "props": [
+  {
+   "type": "sign",
+   "x": 230,
+   "y": 60,
+   "text": "STAFF ONLY",
+   "col": "#ff3b4e",
+   "icon": "warn"
+  }
+ ],
+ "ents": [
+  {
+   "type": "save",
+   "x": 4.5,
+   "y": 11
+  },
+  {
+   "type": "trigger",
+   "x": 14,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_locker",
+   "speaker": "TOBIN",
+   "lines": [
+    "A guard locker. The name tag's been scratched off.",
+    "But that teal patch... that's my old squad's. Zaeden's squad.",
+    "The badge reader still says ACTIVE."
+   ]
+  },
+  {
+   "type": "item",
+   "x": 13.6,
+   "y": 10.3,
+   "kind": "sub",
+   "id": "chakram",
+   "flag": "got_sub_chakram"
+  },
+  {
+   "type": "item",
+   "x": 19,
+   "y": 6,
+   "kind": "item",
+   "id": "coat_hazard",
+   "flag": "got_coat_hazard"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "svclift",
+   "id": "svc_f2",
+   "x": 11.5,
+   "y": 11,
+   "floor": 2
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 8,
+   "cy": 12,
+   "to": "f2_sorting"
+  },
+  {
+   "side": "T",
+   "idx": 0,
+   "cx": 8,
+   "cy": 12,
+   "to": "f2_payroll"
+  },
+  {
+   "side": "B",
+   "idx": 0,
+   "cx": 8,
+   "cy": 12,
+   "to": "f2_processing"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPP....PPPPPPPPPP",
+   "PPPPPPPPPP....PPPPPPPPPP",
+   "PP....................PP",
+   "PP........====........PP",
+   "PP....................PP",
+   "PP......====..........PP",
+   "PP....................PP",
+   "PP......===...........PP",
+   "......................PP",
+   "...=====..............PP",
+   "......................PP",
+   "PPPPPPPPPPPPPPPPPP....PP",
+   "PPPPPPPPPPPPPPPPPP....PP",
+   "PPPPPPPPPPPPPPPPPP==..PP"
+  ]
+ }
+}

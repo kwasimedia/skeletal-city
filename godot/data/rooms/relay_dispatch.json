@@ -1,0 +1,58 @@
+{
+ "id": "relay_dispatch",
+ "name": "Service Dispatch",
+ "area": "relay",
+ "gx": 9,
+ "gy": 3,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "relay",
+ "stairs": [],
+ "props": [],
+ "ents": [
+  {
+   "type": "trigger",
+   "action": "lore",
+   "flag": "lore_relay_dispatch",
+   "requiresFlag": "dispatch_unit_down",
+   "speaker": "NIGHT SHIFT",
+   "x": 18.5,
+   "y": 8,
+   "w": 3,
+   "h": 3,
+   "lines": [
+    "02:11. Pulled the mains on Ward Nine. Every apartment went dark. The meters kept spinning.",
+    "02:14. Heard my own voice on the return line. It was asking my daughter how school went.",
+    "I haven't been home in six weeks. Who's been putting her to bed?"
+   ]
+  },
+  {"type": "sealed_pickup", "kind": "maxmp", "x": 16, "y": 9.5, "flag": "relay_neural_coil", "requiresFlag": "dispatch_unit_down"}
+ ],
+ "enemies": [
+  {"type": "dispatch_unit", "x": 15, "y": 7.125, "skipIf": "dispatch_unit_down"}
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "......................GG",
+   "......................GG",
+   "......................GG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {"side": "L", "idx": 0, "cx": 9, "cy": 3, "to": "relay_switchgear"}
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "f2_suites",
+ "name": "Onboarding Suites",
+ "area": "onboarding",
+ "floor": 2,
+ "gx": 3,
+ "gy": 12,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f2_suites",
+ "props": [
+  {
+   "type": "sign",
+   "x": 60,
+   "y": 52,
+   "text": "INTAKE",
+   "col": "#38f4ff",
+   "icon": "left"
+  },
+  {
+   "type": "sign",
+   "x": 660,
+   "y": 52,
+   "text": "SORTING",
+   "col": "#38f4ff",
+   "icon": "right"
+  }
+ ],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 23,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 20,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_consent",
+   "speaker": "TOBIN",
+   "lines": [
+    "The consent screens already have AGREE lit up.",
+    "One booth keeps replaying a man saying no. The video skips. Now he's saying yes."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "orderly",
+   "x": 14,
+   "y": 11
+  },
+  {
+   "type": "orderly",
+   "x": 34,
+   "y": 11
+  },
+  {
+   "type": "tagdrone",
+   "x": 24,
+   "y": 3
+  }
+ ],
+ "spawners": [
+  {
+   "type": "drudge",
+   "y": 11,
+   "x0": 4,
+   "x1": 44,
+   "max": 2,
+   "every": 160
+  }
+ ],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 3,
+   "cy": 12,
+   "to": "f2_intake"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 4,
+   "cy": 12,
+   "to": "f2_sorting"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP................==========..................PP",
+   "................................................",
+   "..........======..............======............",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

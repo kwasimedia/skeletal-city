@@ -1,0 +1,96 @@
+{
+ "id": "f7_access",
+ "name": "Roof Access",
+ "area": "summit",
+ "floor": 7,
+ "gx": 9,
+ "gy": 40,
+ "w": 1,
+ "h": 2,
+ "theme": "relay",
+ "bg": "f7_roof",
+ "props": [],
+ "ents": [
+  {"type":"breakwall","x":0,"y":8,"w":2,"h":3,"hidden":true,"flag":"mast_breach"},
+  {
+   "type": "lift",
+   "x": 10.5,
+   "y": 25,
+   "y2": 11,
+   "w": 3,
+   "speed": 0.9
+  },
+  {
+   "type": "lamp",
+   "x": 19,
+   "y": 16,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "kite",
+   "x": 16,
+   "y": 20
+  },
+  {
+   "type": "wraith",
+   "x": 17,
+   "y": 11
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"L","idx":0,"cx":9,"cy":40,"to":"f7_mast","hidden":true},
+  {
+   "side": "L",
+   "idx": 1,
+   "cx": 9,
+   "cy": 41,
+   "to": "f7_throne"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 9,
+   "cy": 40,
+   "to": "f7_roof"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 28,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPP....PPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "......................PP",
+   "......................PP",
+   "......................PP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

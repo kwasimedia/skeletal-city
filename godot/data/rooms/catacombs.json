@@ -1,0 +1,246 @@
+{
+ "id": "catacombs",
+ "name": "Coolant Catacombs",
+ "area": "catacombs",
+ "gx": 3,
+ "gy": 2,
+ "w": 3,
+ "h": 2,
+ "theme": "catacomb",
+ "bg": "catacombs",
+ "water": {
+  "y": 21.5,
+  "amp": 2.6,
+  "period": 9
+ },
+ "dark": [
+  {
+   "x": 30,
+   "y": 7,
+   "w": 22,
+   "h": 21
+  }
+ ],
+ "stairs": [
+  {
+   "x": 60,
+   "y": 25,
+   "len": 6,
+   "dir": -1
+  },
+  {
+   "x": 50,
+   "y": 19,
+   "len": 8,
+   "dir": 1
+  }
+ ],
+ "props": [
+  {
+   "type": "sign",
+   "x": 960,
+   "y": 64,
+   "text": "COOLANT 3",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "sign",
+   "x": 320,
+   "y": 256,
+   "text": "NO LIGHT BEYOND",
+   "col": "#ff3b4e"
+  }
+ ],
+ "ents": [
+  {"type":"setpiece","tex":"sump_hatch","x":579,"y":400},
+  {"type":"doorway","id":"sump_in","x":37.5,"y":25,"targetRoom":"sump","target":"sump_out"},
+  {
+   "type": "breakwall",
+   "x": 6,
+   "y": 22,
+   "h": 3,
+   "flag": "secret_cat"
+  },
+  {
+   "type": "item",
+   "kind": "maxhp",
+   "x": 3.8,
+   "y": 23.5,
+   "flag": "got_coil"
+  },
+  {
+   "type": "altar",
+   "x": 24,
+   "y": 11
+  },
+  {
+   "type": "item",
+   "id": "lumen",
+   "x": 24,
+   "y": 9.6,
+   "flag": "got_lumen"
+  },
+  {
+   "type": "lamp",
+   "x": 5,
+   "y": 9.3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "lamp",
+   "x": 16,
+   "y": 9.3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffa040"
+  },
+  {
+   "type": "lamp",
+   "x": 64,
+   "y": 23.2,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "item",
+   "x": 12.5,
+   "y": 2.0,
+   "kind": "sub",
+   "id": "flask",
+   "flag": "got_sub_flask"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "revenant",
+   "x": 20,
+   "y": 11
+  },
+  {
+   "type": "revenant",
+   "x": 28,
+   "y": 11
+  },
+  {
+   "type": "revenant",
+   "x": 11,
+   "y": 25
+  },
+  {
+   "type": "revenant",
+   "x": 19,
+   "y": 25,
+   "rise": true
+  },
+  {
+   "type": "revenant",
+   "x": 35,
+   "y": 25,
+   "rise": true
+  },
+  {
+   "type": "revenant",
+   "x": 43,
+   "y": 25
+  },
+  {
+   "type": "revenant",
+   "x": 47,
+   "y": 25,
+   "rise": true
+  },
+  {
+   "type": "drone",
+   "x": 64,
+   "y": 17
+  },
+  {
+   "type": "revenant",
+   "x": 9,
+   "y": 11,
+   "rise": true
+  },
+  {
+   "type": "revenant",
+   "x": 55,
+   "y": 25
+  },
+  {
+   "type": "revenant",
+   "x": 62,
+   "y": 25,
+   "rise": true
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 28,
+  "rows": [
+   "FFFFFFFFFF....FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+   "FFFFFFFFFF==..FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+   "FF.............................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF..........==.................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF.............................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF........==...................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF.............................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF..........==.................FFFFFFFFFFFFFFFFFFFFFFFFFFF............FF",
+   "FF......................................................................",
+   "FF........==............................................................",
+   "FF......................................................................",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF...........................FFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF...........................FFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF...........................FFFFFFFFFFFFFF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...........................................SSSS................FF",
+   "FFFFFFF...............................................................FF",
+   "FFFFFFF...............................................................FF",
+   "FF....................................................................FF",
+   "FF....................................................................FF",
+   "FF............/FF\\......../F\\.........../FFF\\.........................FF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"
+  ]
+ },
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 5,
+   "cy": 2,
+   "to": "relay"
+  },
+  {
+   "side": "T",
+   "idx": 0,
+   "cx": 3,
+   "cy": 2,
+   "to": "atrium"
+  }
+ ],
+ "spawners": [
+  {
+   "type": "revenant",
+   "y": 25,
+   "x0": 3,
+   "x1": 69,
+   "max": 3,
+   "every": 130
+  },
+  {
+   "type": "revenant",
+   "y": 11,
+   "x0": 3,
+   "x1": 29,
+   "max": 2,
+   "every": 170
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "_doc": "How each piece of gear and each sub-weapon is hidden, by its pickup flag. See game.gd _hide_item for the cover types. 'add' lists extra hidden rewards per room.",
+ "hide": {
+  "got_sub_flask": {
+   "hide": "lamp",
+   "col": "#9fe0ff"
+  },
+  "got_lumen": {
+   "hide": "enemy",
+   "carrier": 0
+  },
+  "got_coat_hazard": {
+   "hide": "lamp",
+   "col": "#38e0d0"
+  },
+  "got_sub_rivet": {
+   "hide": "enemy",
+   "carrier": 2
+  },
+  "got_sub_drones": {
+   "hide": "hidden"
+  },
+  "got_sub_stasis": {
+   "hide": "hidden"
+  },
+  "got_f4_relic": {
+   "hide": "hidden"
+  },
+  "got_coat_archive": {
+   "hide": "hidden"
+  },
+  "got_coat_ward9": {
+   "hide": "hidden"
+  },
+  "got_board_ring": {
+   "hide": "hidden"
+  },
+  "got_exec_wire": {
+   "hide": "hidden"
+  }
+ },
+ "add": {
+  "f6_vault": [
+   {
+    "type": "item",
+    "kind": "maxhp",
+    "x": 44.5,
+    "y": 10,
+    "flag": "got_f6_coil",
+    "hide": "hidden"
+   }
+  ],
+  "f6_galleries": [
+   {
+    "type": "item",
+    "kind": "maxmp",
+    "x": 44,
+    "y": 10,
+    "flag": "got_f6_neural",
+    "hide": "enemy",
+    "carrier": 3
+   }
+  ],
+  "f7_servers": [
+   {
+    "type": "item",
+    "kind": "maxhp",
+    "x": 44.5,
+    "y": 10,
+    "flag": "got_f7_coil",
+    "hide": "hidden"
+   }
+  ],
+  "f7_catwalks": [
+   {
+    "type": "item",
+    "kind": "maxmp",
+    "x": 27,
+    "y": 10,
+    "flag": "got_f7_neural",
+    "hide": "enemy",
+    "carrier": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "f6_landing",
+  "name": "Lift Landing",
+  "area": "core",
+  "floor": 6,
+  "gx": 0,
+  "gy": 36,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_memorial",
+  "name": "Founder's Memorial",
+  "area": "core",
+  "floor": 6,
+  "gx": 1,
+  "gy": 36,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_galleries",
+  "name": "Crew Galleries",
+  "area": "core",
+  "floor": 6,
+  "gx": 3,
+  "gy": 36,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_nursery",
+  "name": "Pod Nursery",
+  "area": "core",
+  "floor": 6,
+  "gx": 5,
+  "gy": 36,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_spine",
+  "name": "Cable Spine",
+  "area": "core",
+  "floor": 6,
+  "gx": 6,
+  "gy": 35,
+  "w": 1,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_vault",
+  "name": "Coolant Vault",
+  "area": "core",
+  "floor": 6,
+  "gx": 7,
+  "gy": 35,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_checkpoint",
+  "name": "Checkpoint",
+  "area": "core",
+  "floor": 6,
+  "gx": 9,
+  "gy": 35,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_antechamber",
+  "name": "Antechamber",
+  "area": "core",
+  "floor": 6,
+  "gx": 10,
+  "gy": 35,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f6_core",
+  "name": "Brain Core",
+  "area": "core",
+  "floor": 6,
+  "gx": 11,
+  "gy": 35,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ }
+]

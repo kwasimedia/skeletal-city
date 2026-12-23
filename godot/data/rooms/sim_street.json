@@ -1,0 +1,124 @@
+{
+ "id": "sim_street",
+ "name": "Ward Nine Street",
+ "area": "sim",
+ "floor": 3,
+ "gx": 4,
+ "gy": 20,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "sim_street",
+ "props": [],
+ "enemies": [],
+ "spawners": [],
+ "doors": [],
+ "ents": [
+  {
+   "type": "npc",
+   "id": "npc_vendor",
+   "sprite": "vendor",
+   "x": 5.75,
+   "y": 11.0,
+   "speaker": "VENDOR",
+   "anim": "idle",
+   "facing": 1,
+   "facePlayer": true
+  },
+  {
+   "type": "npc",
+   "id": "npc_super",
+   "sprite": "super",
+   "x": 20.188,
+   "y": 11.0,
+   "speaker": "SUPER",
+   "anim": "idle",
+   "facing": -1,
+   "facePlayer": true,
+   "hideIf": [
+    "sim_super_fight",
+    "sim_plaza_open"
+   ]
+  },
+  {
+   "type": "doorway",
+   "id": "street_block",
+   "x": 1.5,
+   "y": 11,
+   "targetRoom": "sim_hall",
+   "target": "hall_stairs"
+  },
+  {
+   "type": "doorway",
+   "id": "street_diner",
+   "x": 12.88,
+   "y": 11,
+   "targetRoom": "sim_diner",
+   "target": "diner_door"
+  },
+  {
+   "type": "doorway",
+   "id": "street_gate",
+   "x": 21.31,
+   "y": 11,
+   "targetRoom": "sim_plaza",
+   "target": "plaza_gate",
+   "needs": "sim_plaza_open",
+   "speaker": "SUPER",
+   "locked": [
+    "@SUPER: Curfew, Mr. Krall. Nobody leaves the block tonight.",
+    "@SUPER: Your partner's waiting at Mae's. Corner booth."
+   ],
+   "lockedAction": "sim_super"
+  },
+  {
+   "type": "trigger",
+   "x": 6.12,
+   "y": 7,
+   "w": 2,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_noodle",
+   "speaker": "VENDOR",
+   "lines": [
+    "@VENDOR: Two bowls? Two bowls. You and the big guy, always two bowls.",
+    "@TOBIN: Just one tonight.",
+    "@VENDOR: Two bowls."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 10.56,
+   "y": 7,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_vending",
+   "speaker": "TOBIN",
+   "lines": [
+    "Every can in the machine is the same drink. ONBOARD. Tastes like nothing."
+   ]
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ },
+ "rain": true
+}

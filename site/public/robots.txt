@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kwasimedia.github.io/skeletal-city/sitemap.xml

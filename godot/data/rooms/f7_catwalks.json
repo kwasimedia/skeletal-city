@@ -1,0 +1,125 @@
+{
+ "id": "f7_catwalks",
+ "name": "Maintenance Catwalks",
+ "area": "summit",
+ "floor": 7,
+ "gx": 2,
+ "gy": 41,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_ascent",
+ "props": [],
+ "ents": [
+  {
+   "type": "hazard",
+   "x": 14,
+   "y": 12,
+   "w": 4,
+   "h": 2,
+   "dmg": 16,
+   "look": "drop"
+  },
+  {
+   "type": "hazard",
+   "x": 31,
+   "y": 12,
+   "w": 4,
+   "h": 2,
+   "dmg": 16,
+   "look": "drop"
+  },
+  {
+   "type": "lamp",
+   "x": 8,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 42,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 20,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_catwalks",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Watch the gaps. It's a long way down, and the whole city's on fire at the bottom.",
+    "@TOBIN: On fire?",
+    "@NORCANA: They're waking up, Krall. All of them at once. And they're angry."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "guard",
+   "x": 10,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "kite",
+   "x": 22,
+   "y": 4
+  },
+  {
+   "type": "guard",
+   "x": 27,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "kite",
+   "x": 40,
+   "y": 4
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 2,
+   "cy": 41,
+   "to": "f7_stairwell"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 3,
+   "cy": 41,
+   "to": "f7_antechamber"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP...................=====............=====...PP",
+   "................................................",
+   "............========.........========...........",
+   "................................................",
+   "PPPPPPPPPPPPPP....PPPPPPPPPPPPP....PPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPP....PPPPPPPPPPPPP....PPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPP....PPPPPPPPPPPPP....PPPPPPPPPPPPP"
+  ]
+ }
+}

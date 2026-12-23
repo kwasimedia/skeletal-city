@@ -1,0 +1,33 @@
+{
+ "id":"transmission_crown", "name":"Transmission Crown", "area":"spire",
+ "gx":9, "gy":1, "w":1, "h":1, "theme":"shaft", "bg":"array_sky",
+ "stairs":[], "props":[],
+ "ents":[
+  {"type":"item","kind":"maxhp","x":13,"y":9.5,"flag":"array_vital_coil"},
+  {"type":"trigger","action":"lore","flag":"lore_array_crown","speaker":"SIGNAL ENGINEER",
+   "x":17,"y":8,"w":4,"h":3,
+   "lines":[
+    "Ward Nine used to call in requests on the night shift. Songs, mostly. Once, a marriage proposal.",
+    "Last night the same man called again. Same proposal. Even the train in the background went by on cue.",
+    "I pulled the antenna lead. He kept talking."
+   ]}
+ ],
+ "enemies":[],
+ "tiles":{"width":24,"height":14,"rows":[
+  "SSSSSSSSSSSSSSSSSSSSSSSS",
+  "SSSSSSSSSSSSSSSSSSSSSSSS",
+  "SS....................SS",
+  "SS....................SS",
+  "SS....................SS",
+  "SS....................SS",
+  "SS....................SS",
+  "SS....................SS",
+  "......................SS",
+  "......................SS",
+  "......................SS",
+  "SSSSSSSSSSSSSSSSSSSSSSSS",
+  "SSSSSSSSSSSSSSSSSSSSSSSS",
+  "SSSSSSSSSSSSSSSSSSSSSSSS"
+ ]},
+ "doors":[{"side":"L","idx":0,"cx":9,"cy":1,"to":"signal_junction"}]
+}

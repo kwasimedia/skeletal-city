@@ -1,0 +1,29 @@
+{
+ "id":"f6_containment","name":"Containment Three","area":"core","floor":6,"gx":5,"gy":35,"w":1,"h":1,"theme":"relay","bg":"f6_crew",
+ "props":[],"stairs":[],"spawners":[],
+ "enemies":[{"type":"convergence","x":16,"y":11,"skipIf":"convergence_down"}],
+ "ents":[
+  {"type":"sealed_pickup","kind":"item","id":"triad","x":20,"y":9.5,"flag":"got_triad","requiresFlag":"convergence_down"},
+  {"type":"trigger","action":"lore","flag":"lore_three","requiresFlag":"convergence_down","speaker":"RECOVERY / BED 03","x":14,"y":8,"w":3,"h":3,
+   "lines":["Nurse's note: The soldier counts the exits. The technician counts the lamps. The patient asks me to turn them off.",
+    "They all answer to different names. Management says I can only order one breakfast.",
+    "@TOBIN: Three names. I'm taking all three."]}
+ ],
+ "doors":[{"side":"B","idx":0,"cx":5,"cy":35,"to":"f6_nursery"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PPPP...PPPPPPPPPPPPPPPPP",
+  "PPPP...PPPPPPPPPPPPPPPPP",
+  "PPPP===PPPPPPPPPPPPPPPPP"
+ ]}
+}

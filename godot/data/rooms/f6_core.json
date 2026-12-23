@@ -1,0 +1,86 @@
+{
+ "id": "f6_core",
+ "name": "Brain Core",
+ "area": "core",
+ "floor": 6,
+ "gx": 11,
+ "gy": 35,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_core",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 43,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "founder_shutter",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 8,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "founder",
+   "flag": "founder_dead"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "founder",
+   "x": 24,
+   "y": 11,
+   "skipIf": "founder_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 11,
+   "cy": 35,
+   "to": "f6_antechamber"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "..............................................PP",
+   "......=====..........................=====....PP",
+   "..............................................PP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

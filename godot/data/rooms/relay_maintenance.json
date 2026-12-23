@@ -1,0 +1,82 @@
+{
+ "id": "relay_maintenance",
+ "name": "Relay Maintenance",
+ "area": "relay",
+ "gx": 7,
+ "gy": 2,
+ "w": 1,
+ "h": 2,
+ "theme": "relay",
+ "bg": "relay",
+ "stairs": [
+  {
+   "x": 17,
+   "y": 18,
+   "len": 7,
+   "dir": -1
+  },
+  {
+   "x": 6,
+   "y": 25,
+   "len": 7,
+   "dir": 1
+  }
+ ],
+ "props": [
+  {"type": "vent", "x": 310, "y": 400}
+ ],
+ "ents": [
+  {"type": "lamp", "x": 19, "y": 7, "chain": 34, "drop": "cell5", "col": "#ffb050"}
+ ],
+ "enemies": [],
+ "tiles": {
+  "width": 24,
+  "height": 28,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "......................GG",
+   "......................GG",
+   "......................GG",
+   "SSSSSSSSSS=======SSSSSSS",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG...........SSSSS....GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG......................",
+   "GG......................",
+   "GG......................",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 7,
+   "cy": 2,
+   "to": "relay"
+  },
+  {
+   "side": "R",
+   "idx": 1,
+   "cx": 7,
+   "cy": 3,
+   "to": "relay_switchgear"
+  }
+ ]
+}

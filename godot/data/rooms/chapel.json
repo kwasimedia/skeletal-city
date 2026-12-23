@@ -1,0 +1,208 @@
+{
+ "id": "chapel",
+ "name": "Wellness Chapel",
+ "area": "chapel",
+ "gx": 4,
+ "gy": 0,
+ "w": 3,
+ "h": 1,
+ "theme": "cathedral",
+ "bg": "chapel",
+ "stairs": [
+  {
+   "x": 27,
+   "y": 11,
+   "len": 4,
+   "dir": 1
+  },
+  {
+   "x": 44,
+   "y": 11,
+   "len": 4,
+   "dir": -1
+  }
+ ],
+ "props": [
+  {
+   "type": "sign",
+   "x": 896,
+   "y": 64,
+   "text": "WELLNESS",
+   "col": "#ff3fd8",
+   "vertical": true
+  },
+  {
+   "type": "sign",
+   "x": 128,
+   "y": 48,
+   "text": "NODE 9",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "holo",
+   "x": 960,
+   "y": 48,
+   "w": 56,
+   "h": 26,
+   "col": "#38f4ff",
+   "text": "CHOIR NET"
+  },
+  {
+   "type": "glow",
+   "x": 392,
+   "y": 192,
+   "col": "#38f4ff",
+   "r": 40
+  }
+ ],
+ "ents": [
+  {
+   "type": "altar",
+   "x": 66,
+   "y": 11
+  },
+  {
+   "type": "crumble",
+   "x": 22,
+   "y": 11,
+   "w": 5,
+   "delay": 30
+  },
+  {
+   "type": "hazard",
+   "x": 22,
+   "y": 12,
+   "w": 5,
+   "h": 1
+  },
+  {
+   "type": "crumble",
+   "x": 57,
+   "y": 11,
+   "w": 6,
+   "delay": 40
+  },
+  {
+   "type": "item",
+   "id": "whip_mk2",
+   "x": 66,
+   "y": 9.6,
+   "flag": "got_mk2"
+  },
+  {
+   "type": "trigger",
+   "x": 46,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "ambush",
+   "group": "chapel"
+  },
+  {
+   "type": "lamp",
+   "x": 19,
+   "y": 8,
+   "chain": 60,
+   "drop": "cell5",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "lamp",
+   "x": 35.5,
+   "y": 5.3,
+   "chain": 30,
+   "drop": "sub:disc",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "lamp",
+   "x": 52,
+   "y": 8,
+   "chain": 60,
+   "drop": "hp",
+   "col": "#ffa040"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "soldier",
+   "x": 16,
+   "y": 11
+  },
+  {
+   "type": "revenant",
+   "x": 30,
+   "y": 11
+  },
+  {
+   "type": "drone",
+   "x": 40,
+   "y": 4
+  },
+  {
+   "type": "turret",
+   "x": 50.5,
+   "y": 2.5,
+   "mount": "C",
+   "hidden": true,
+   "group": "chapel"
+  },
+  {
+   "type": "turret",
+   "x": 55.5,
+   "y": 2.5,
+   "mount": "C",
+   "hidden": true,
+   "group": "chapel"
+  },
+  {
+   "type": "turret",
+   "x": 69.5,
+   "y": 7.5,
+   "mount": "R",
+   "hidden": true,
+   "group": "chapel"
+  },
+  {
+   "type": "soldier",
+   "x": 64,
+   "y": 11
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 14,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG....................................................................GG",
+   "GG....................................................................GG",
+   "GG....................................................................GG",
+   "GG....................................................................GG",
+   "GG....................................................................GG",
+   "GG.............................=========..............................GG",
+   "......................................................................GG",
+   "............RR....................RR...........RR.....................GG",
+   "............RR....................RR...........RR.....................GG",
+   "GGGGGGGGGGGGGGGGGGGGGG.....GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG......GGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGG.....GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG....GGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG....GGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 4,
+   "cy": 0,
+   "to": "atrium"
+  },
+  {
+   "side": "B",
+   "idx": 2,
+   "cx": 6,
+   "cy": 0,
+   "to": "relay"
+  }
+ ]
+}

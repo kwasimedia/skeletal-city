@@ -1,0 +1,39 @@
+{
+ "frame_w": 174,
+ "frame_h": 144,
+ "anchor": [
+  78,
+  135
+ ],
+ "scale": 3,
+ "anims": {
+  "walk": {
+   "start": 0,
+   "count": 8,
+   "pts": {}
+  },
+  "swipe": {
+   "start": 8,
+   "count": 5,
+   "pts": {},
+   "times": [
+    0,
+    8,
+    18,
+    30,
+    40
+   ]
+  },
+  "rise": {
+   "start": 13,
+   "count": 2,
+   "pts": {}
+  },
+  "stagger": {
+   "start": 15,
+   "count": 2,
+   "pts": {}
+  }
+ },
+ "cols": 16
+}

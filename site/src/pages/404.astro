@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { href } from '../lib/site';
+---
+<BaseLayout title="Signal lost — Skeletal City" description="That page is not in the arcology." noindex>
+  <section class="not-found">
+    <div class="container not-found__inner">
+      <p class="kicker">Error 404 // signal lost</p>
+      <p class="not-found__code" aria-hidden="true">404</p>
+      <h1 class="display">This floor doesn’t <em>exist.</em></h1>
+      <p class="lead">The page you were looking for isn’t in the arcology. The stairs have been rerouted.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href={href('/')}>Back to the surface</a>
+        <a class="btn" href={href('/play/')}>Play in browser</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .not-found {
+    display: grid;
+    place-items: center;
+    min-height: 68vh;
+    padding-block: clamp(70px, 10vw, 150px);
+  }
+
+  .not-found__inner {
+    position: relative;
+  }
+
+  .not-found__code {
+    margin: 0 0 1.2rem;
+    color: transparent;
+    font-family: var(--font-display);
+    font-size: clamp(6rem, 24vw, 17rem);
+    font-style: italic;
+    font-weight: 900;
+    line-height: 0.7;
+    -webkit-text-stroke: 1px rgba(var(--cyan-rgb), 0.45);
+    text-shadow: 0.03em 0.03em 0 rgba(var(--magenta-rgb), 0.28);
+  }
+
+  .not-found h1 {
+    margin-bottom: 1.1rem;
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    line-height: 0.9;
+  }
+
+  .not-found h1 em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .not-found .lead {
+    max-width: 46ch;
+    margin-bottom: 1.6rem;
+  }
+</style>

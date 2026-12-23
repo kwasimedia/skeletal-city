@@ -1,0 +1,144 @@
+{
+	"id": "f2_intake",
+	"name": "Intake Concourse",
+	"area": "onboarding",
+	"floor": 2,
+	"gx": 0,
+	"gy": 12,
+	"w": 3,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f2_intake",
+	"props": [
+		{
+			"type": "sign",
+			"x": 1000,
+			"y": 52,
+			"text": "SUITES",
+			"col": "#38f4ff",
+			"icon": "right"
+		},
+		{
+			"type": "sign",
+			"x": 300,
+			"y": 52,
+			"text": "ONBOARDING IS FAMILY",
+			"col": "#ff3fd8",
+			"icon": "logo"
+		}
+	],
+	"ents": [
+		{
+			"type": "teleport",
+			"x": 5,
+			"y": 11,
+			"id": "f2_lift",
+			"target": "choir_lift",
+			"targetRoom": "choir"
+		},
+		{
+			"type": "lamp",
+			"x": 14,
+			"y": 4,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#38e0d0"
+		},
+		{
+			"type": "lamp",
+			"x": 36,
+			"y": 4,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#38e0d0"
+		},
+		{
+			"type": "lamp",
+			"x": 66,
+			"y": 4,
+			"style": "conduit",
+			"drop": "sub:grenade",
+			"col": "#ffa040"
+		},
+		{
+			"type": "trigger",
+			"x": 28,
+			"y": 2,
+			"w": 2,
+			"h": 9,
+			"action": "lore",
+			"flag": "lore_queue",
+			"speaker": "TOBIN",
+			"lines": [
+				"The counter on the wall says four hundred thousand and climbing.",
+				"Every arrow in this place points in. Not one points out."
+			]
+		}
+	],
+	"enemies": [
+		{
+			"type": "orderly",
+			"x": 24,
+			"y": 11
+		},
+		{
+			"type": "orderly",
+			"x": 50,
+			"y": 11
+		},
+		{
+			"type": "orderly",
+			"x": 64,
+			"y": 11
+		},
+		{
+			"type": "tagdrone",
+			"x": 38,
+			"y": 5
+		},
+		{
+			"type": "tagdrone",
+			"x": 60,
+			"y": 4
+		}
+	],
+	"spawners": [
+		{
+			"type": "drudge",
+			"y": 11,
+			"x0": 10,
+			"x1": 68,
+			"max": 2,
+			"every": 170
+		}
+	],
+	"doors": [
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 2,
+			"cy": 12,
+			"to": "f2_suites"
+		}
+	],
+	"tiles": {
+		"width": 72,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP....................................................................PP",
+			"PP...................................................======...........PP",
+			"PP......................................................................",
+			"PP................========....PPPP........=========.....................",
+			"PP............................PPPP......................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

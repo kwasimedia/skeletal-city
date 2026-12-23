@@ -1,0 +1,112 @@
+[
+ {
+  "id": "f4_backup",
+  "name": "Backup Lab",
+  "area": "archive",
+  "floor": 4,
+  "gx": 0,
+  "gy": 30,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_gallery",
+  "name": "Retention Gallery",
+  "area": "archive",
+  "floor": 4,
+  "gx": 1,
+  "gy": 30,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_stacks",
+  "name": "Record Stacks",
+  "area": "archive",
+  "floor": 4,
+  "gx": 4,
+  "gy": 29,
+  "w": 1,
+  "h": 2,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_reading",
+  "name": "Reading Room",
+  "area": "archive",
+  "floor": 4,
+  "gx": 4,
+  "gy": 28,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_legacy",
+  "name": "Founder's Legacy Hall",
+  "area": "archive",
+  "floor": 4,
+  "gx": 5,
+  "gy": 28,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_coldvault",
+  "name": "Cold Vault",
+  "area": "archive",
+  "floor": 4,
+  "gx": 8,
+  "gy": 28,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_consent",
+  "name": "Consent Vault",
+  "area": "archive",
+  "floor": 4,
+  "gx": 10,
+  "gy": 28,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_continuity",
+  "name": "Continuity Lab",
+  "area": "archive",
+  "floor": 4,
+  "gx": 12,
+  "gy": 28,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_secret",
+  "name": "Unfiled Records",
+  "area": "archive",
+  "floor": 4,
+  "gx": 5,
+  "gy": 29,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f4_lift",
+  "name": "Executive Lift",
+  "area": "archive",
+  "floor": 4,
+  "gx": 13,
+  "gy": 28,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ }
+]

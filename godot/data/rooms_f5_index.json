@@ -1,0 +1,101 @@
+[
+ {
+  "id": "f5_arrival",
+  "name": "Executive Arrival",
+  "area": "executive",
+  "floor": 5,
+  "gx": 0,
+  "gy": 24,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_pool",
+  "name": "Assistant Pool",
+  "area": "executive",
+  "floor": 5,
+  "gx": 2,
+  "gy": 24,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_garden",
+  "name": "Sky Garden",
+  "area": "executive",
+  "floor": 5,
+  "gx": 3,
+  "gy": 24,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_trading",
+  "name": "Trading Floor",
+  "area": "executive",
+  "floor": 5,
+  "gx": 6,
+  "gy": 24,
+  "w": 3,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_collection",
+  "name": "Private Collection",
+  "area": "executive",
+  "floor": 5,
+  "gx": 9,
+  "gy": 24,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_office",
+  "name": "Sereya's Office",
+  "area": "executive",
+  "floor": 5,
+  "gx": 11,
+  "gy": 24,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_security",
+  "name": "Security Suite",
+  "area": "executive",
+  "floor": 5,
+  "gx": 12,
+  "gy": 24,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_boardroom",
+  "name": "Boardroom",
+  "area": "executive",
+  "floor": 5,
+  "gx": 14,
+  "gy": 24,
+  "w": 2,
+  "h": 1,
+  "theme": "relay"
+ },
+ {
+  "id": "f5_corelift",
+  "name": "Core Lift",
+  "area": "executive",
+  "floor": 5,
+  "gx": 16,
+  "gy": 24,
+  "w": 1,
+  "h": 1,
+  "theme": "relay"
+ }
+]

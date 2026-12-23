@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { href } from '../../lib/site';
+
+const posts = [
+  {
+    slug: 'browser-build-live',
+    tag: 'Release',
+    date: '2026-12-22',
+    displayDate: 'December 22, 2026',
+    title: 'The Rain Gate is open: Skeletal City is live in your browser',
+    excerpt:
+      'The whole seven-floor game now runs on the website. What is in the web build, how it works, and the few things to know before your first climb.',
+  },
+  {
+    slug: 'seven-floors',
+    tag: 'Design',
+    date: '2026-12-20',
+    displayDate: 'December 20, 2026',
+    title: 'The tower, floor by floor',
+    excerpt:
+      'A quick tour of the seven floors of Ostrander-Kiel — and why each one ends with a new way to move.',
+  },
+];
+---
+<BaseLayout
+  title="Devlog — Skeletal City"
+  description="Release notes and design notes from the making of Skeletal City."
+>
+  <section class="prose-page">
+    <div class="container">
+      <header class="devlog-head">
+        <p class="kicker">Devlog</p>
+        <h1 class="display">Notes from the <em>ascent.</em></h1>
+        <p class="lead">Release news, design notes and things worth saying out loud while building a tower.</p>
+      </header>
+
+      <div class="post-list">
+        {
+          posts.map((post, i) => (
+            <article class="post-card panel" data-reveal>
+              <div class="post-card__meta">
+                <span class="post-card__num">{String(i + 1).padStart(2, '0')}</span>
+                <span class="tag tag--cyan">{post.tag}</span>
+                <time datetime={post.date}>{post.displayDate}</time>
+              </div>
+              <h2><a href={href(`/devlog/${post.slug}/`)}>{post.title}</a></h2>
+              <p>{post.excerpt}</p>
+              <a class="text-link" href={href(`/devlog/${post.slug}/`)}>Read the entry</a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .devlog-head {
+    max-width: 900px;
+    margin-bottom: clamp(2.6rem, 5vw, 4.4rem);
+  }
+
+  .devlog-head h1 {
+    margin-bottom: 1.15rem;
+    font-size: clamp(3.2rem, 7vw, 6.4rem);
+    line-height: 0.86;
+  }
+
+  .devlog-head h1 em {
+    color: var(--cyan);
+    font-style: italic;
+  }
+
+  .devlog-head .lead {
+    max-width: 52ch;
+    margin-bottom: 0;
+  }
+
+  .post-list {
+    display: grid;
+    gap: clamp(12px, 1.5vw, 18px);
+    max-width: 1000px;
+  }
+
+  .post-card {
+    display: block;
+    padding: clamp(1.35rem, 3vw, 2.4rem);
+    text-decoration: none;
+  }
+
+  .post-card__meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    margin-bottom: 1rem;
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+  }
+
+  .post-card__num {
+    color: var(--cyan);
+    font-family: var(--font-pixel);
+    font-size: 0.52rem;
+  }
+
+  .post-card h2 {
+    max-width: 24ch;
+    margin-bottom: 0.85rem;
+    font-size: clamp(2rem, 4.2vw, 3.7rem);
+    line-height: 0.92;
+  }
+
+  .post-card h2 a {
+    text-decoration: none;
+    background-image: linear-gradient(var(--cyan), var(--cyan));
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    transition: background-size 240ms ease;
+  }
+
+  .post-card:hover h2 a {
+    background-size: 100% 1px;
+  }
+
+  .post-card p {
+    max-width: 62ch;
+    margin-bottom: 1.1rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+</style>

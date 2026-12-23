@@ -1,0 +1,67 @@
+{
+ "choirmaster": {
+  "name": "The Choirmaster",
+  "hp": 520,
+  "atk": 16,
+  "def": 2,
+  "xp": 400,
+  "hw": 12,
+  "h": 40,
+  "boss": true,
+  "knock": false,
+  "gravity": false
+ },
+ "drone": {
+  "name": "Watcher Drone",
+  "hp": 10,
+  "atk": 8,
+  "def": 0,
+  "xp": 6,
+  "hw": 8,
+  "h": 12,
+  "machine": true,
+  "gravity": false,
+  "knock": false
+ },
+ "enforcer": {
+  "name": "Enforcer Vosk",
+  "hp": 240,
+  "atk": 14,
+  "def": 2,
+  "xp": 140,
+  "hw": 9,
+  "h": 50,
+  "boss": true,
+  "knock": false
+ },
+ "revenant": {
+  "name": "Scrap Revenant",
+  "hp": 22,
+  "atk": 10,
+  "def": 0,
+  "xp": 9,
+  "hw": 6,
+  "h": 28
+ },
+ "soldier": {
+  "name": "Kiel Trooper",
+  "hp": 30,
+  "atk": 12,
+  "def": 1,
+  "xp": 14,
+  "hw": 6,
+  "h": 36
+ },
+ "turret": {
+  "name": "Sentry Turret",
+  "hp": 18,
+  "atk": 10,
+  "def": 1,
+  "xp": 8,
+  "hw": 7,
+  "h": 14,
+  "machine": true,
+  "gravity": false,
+  "knock": false
+ }
+}

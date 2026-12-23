@@ -1,0 +1,24 @@
+{
+ "frame_w": 168,
+ "frame_h": 147,
+ "anchor": [
+  78,
+  138
+ ],
+ "scale": 3,
+ "cols": 12,
+ "anims": {
+  "idle": {
+   "start": 0,
+   "count": 4,
+   "pts": {},
+   "period": 60
+  },
+  "talk": {
+   "start": 4,
+   "count": 8,
+   "pts": {},
+   "period": 96
+  }
+ }
+}

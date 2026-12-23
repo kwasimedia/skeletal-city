@@ -1,0 +1,45 @@
+{
+ "id": "relay_switchgear",
+ "name": "Switchgear Room",
+ "area": "relay",
+ "gx": 8,
+ "gy": 3,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "relay",
+ "stairs": [],
+ "props": [],
+ "ents": [
+  {"type": "arc_fault", "x": 7, "y": 11, "offset": 0, "shutdown": "dispatch_unit_down"},
+  {"type": "arc_fault", "x": 16, "y": 11, "offset": 90, "shutdown": "dispatch_unit_down"},
+  {"type": "lamp", "x": 12, "y": 6, "chain": 45, "drop": "cell5", "col": "#38f4ff"}
+ ],
+ "enemies": [
+  {"type": "drone", "x": 14, "y": 6.5, "skipIf": "dispatch_unit_down"}
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "........................",
+   "........................",
+   "........................",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {"side": "L", "idx": 0, "cx": 8, "cy": 3, "to": "relay_maintenance"},
+  {"side": "R", "idx": 0, "cx": 8, "cy": 3, "to": "relay_dispatch"}
+ ]
+}

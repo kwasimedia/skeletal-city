@@ -1,0 +1,30 @@
+{
+ "id":"f2_flood","name":"Submerged Processing","area":"processing","floor":2,
+ "gx":9,"gy":14,"w":1,"h":1,"theme":"relay","bg":"f2_podbay",
+ "stairs":[],"props":[],"spawners":[],
+ "water":{"y":7.9,"amp":1.3,"period":7,"industrial":true},
+ "ents":[
+  {"type":"arc_fault","x":15,"y":11,"offset":0,"shutdown":"lore_zero"},
+  {"type":"arc_fault","x":7,"y":11,"offset":90,"shutdown":"lore_zero"},
+  {"type":"lamp","x":11,"y":5.5,"chain":44,"drop":"hp"}
+ ],
+ "enemies":[{"type":"revenant","x":10,"y":11,"rise":true,"skipIf":"lore_zero"}],
+ "doors":[{"side":"L","idx":0,"cx":9,"cy":14,"to":"f2_processing","hidden":true},
+          {"side":"R","idx":0,"cx":9,"cy":14,"to":"f2_observation"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP.......=====........PP",
+  "........................",
+  "........................",
+  "........................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

@@ -1,0 +1,117 @@
+{
+ "id": "f6_galleries",
+ "name": "Crew Galleries",
+ "area": "core",
+ "floor": 6,
+ "gx": 3,
+ "gy": 36,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_crew",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 26,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 44,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 10,
+   "y": 2,
+   "w": 3,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f6_crew",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: The Skeleton Crew. Thousands of them. Asleep, wired into him.",
+    "@TOBIN: That's where the harvest goes. Not to the board. To him.",
+    "@NORCANA: Their minds are what keep him thinking. Every pod is a person, Krall.",
+    "@TOBIN: Then I'm not leaving them plugged in."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "husk",
+   "x": 17,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "synapse",
+   "x": 26,
+   "y": 5
+  },
+  {
+   "type": "husk",
+   "x": 34,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "docent",
+   "x": 44,
+   "y": 11,
+   "facing": -1
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 3,
+   "cy": 36,
+   "to": "f6_memorial"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 4,
+   "cy": 36,
+   "to": "f6_nursery"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP................======..............=====...PP",
+   "................................................",
+   "........=======.............=======.............",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

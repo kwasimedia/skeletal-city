@@ -1,0 +1,76 @@
+{
+ "id": "f7_throne",
+ "name": "Control Throne",
+ "area": "summit",
+ "floor": 7,
+ "gx": 8,
+ "gy": 41,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_systems",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 5,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_throne",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: The chair's still warm. The needles are wet. She was plugged in seconds ago.",
+    "@TOBIN: Then where is she?",
+    "@NORCANA: The roof lift's moving. Krall, she's going for the roof!"
+   ]
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 8,
+   "cy": 41,
+   "to": "f7_arbiter"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 8,
+   "cy": 41,
+   "to": "f7_access"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........KKKKKKKK........",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

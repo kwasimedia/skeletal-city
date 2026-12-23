@@ -1,0 +1,93 @@
+{
+ "id": "f2_chamber",
+ "name": "Assembly Chamber",
+ "area": "assembly",
+ "floor": 2,
+ "gx": 0,
+ "gy": 13,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f2_chamber",
+ "props": [],
+ "ents": [
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "crew_shutter",
+   "x": 22,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 14,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "crewmate",
+   "flag": "crew_dead"
+  },
+  {
+   "type": "ochair",
+   "id": "onboard_chair",
+   "x": 4,
+   "y": 11,
+   "facing": 1
+  },
+  {
+   "type": "lamp",
+   "x": 5,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 18,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "crewmate",
+   "x": 8,
+   "y": 11,
+   "facing": 1
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 0,
+   "cy": 13,
+   "to": "f2_shaft"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP......................",
+   "PP......................",
+   "PP......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

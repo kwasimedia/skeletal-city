@@ -1,0 +1,26 @@
+{
+ "id":"f2_foreman","name":"Press Control","area":"onboarding","floor":2,
+ "gx":4,"gy":11,"w":1,"h":1,"theme":"relay","bg":"f2_processing",
+ "stairs":[],"props":[],"spawners":[],
+ "enemies":[{"type":"foreman","x":9,"y":11,"skipIf":"foreman_down"}],
+ "ents":[{"type":"line_belt"},
+  {"type":"sealed_pickup","kind":"item","id":"clutch","x":3.75,"y":9.25,"flag":"got_clutch","requiresFlag":"foreman_down"}
+ ],
+ "doors":[{"side":"R","idx":0,"cx":4,"cy":11,"to":"f2_diverter"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP......................",
+  "PP......................",
+  "PP......................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

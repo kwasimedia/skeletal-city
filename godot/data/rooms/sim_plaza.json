@@ -1,0 +1,61 @@
+{
+ "id": "sim_plaza",
+ "name": "Broadcast Plaza",
+ "area": "sim",
+ "floor": 3,
+ "gx": 8,
+ "gy": 20,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "sim_plaza",
+ "props": [],
+ "enemies": [],
+ "spawners": [],
+ "doors": [],
+ "ents": [
+  {
+   "type": "doorway",
+   "id": "plaza_gate",
+   "x": 2.5,
+   "y": 13,
+   "targetRoom": "sim_street",
+   "target": "street_gate"
+  },
+  {
+   "type": "trigger",
+   "x": 9,
+   "y": 9,
+   "w": 4,
+   "h": 4,
+   "action": "sim_break"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ },
+ "rain": true,
+ "founder": [
+  90,
+  16,
+  204,
+  102
+ ]
+}

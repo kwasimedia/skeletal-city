@@ -1,0 +1,152 @@
+{
+ "id": "f2_sorting",
+ "name": "Sorting Line",
+ "area": "onboarding",
+ "floor": 2,
+ "gx": 5,
+ "gy": 12,
+ "w": 3,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f2_processing",
+ "props": [
+  {
+   "type": "sign",
+   "x": 500,
+   "y": 52,
+   "text": "QUALITY IS CARE",
+   "col": "#ff3fd8",
+   "icon": "logo"
+  },
+  {
+   "type": "sign",
+   "x": 1010,
+   "y": 52,
+   "text": "STAFF WING",
+   "col": "#ffa040",
+   "icon": "right"
+  }
+ ],
+ "ents": [
+  {
+   "type": "lift",
+   "x": 18,
+   "y": 9,
+   "x2": 32,
+   "w": 3,
+   "speed": 0.8
+  },
+  {
+   "type": "lift",
+   "x": 37,
+   "y": 9,
+   "x2": 51,
+   "w": 3,
+   "speed": 0.8
+  },
+  {
+   "type": "lamp",
+   "x": 10,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 60,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 34,
+   "y": 2,
+   "w": 2,
+   "h": 7,
+   "action": "lore",
+   "flag": "lore_pods",
+   "speaker": "TOBIN",
+   "lines": [
+    "Name tags on every pod. Name, age, district.",
+    "Contract: Perpetual. All of them."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "tagdrone",
+   "x": 26,
+   "y": 5
+  },
+  {
+   "type": "tagdrone",
+   "x": 44,
+   "y": 4
+  },
+  {
+   "type": "tagdrone",
+   "x": 58,
+   "y": 6
+  },
+  {
+   "type": "orderly",
+   "x": 8,
+   "y": 11
+  },
+  {
+   "type": "orderly",
+   "x": 62,
+   "y": 11
+  }
+ ],
+ "spawners": [
+  {
+   "type": "drudge",
+   "y": 13,
+   "x0": 17,
+   "x1": 54,
+   "max": 3,
+   "every": 140
+  }
+ ],
+ "doors": [
+  {"side":"T","idx":1,"cx":6,"cy":12,"to":"f2_conveyor"},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 5,
+   "cy": 12,
+   "to": "f2_suites"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 7,
+   "cy": 12,
+   "to": "f2_lockers"
+  }
+ ],
+ "tiles": {
+  "width": 72,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP....PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP....PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "PP....................................................................PP",
+   "........................................................................",
+   "..................................==....................................",
+   "........................................................................",
+   "PPPPPPPPPPPPPPPP........................................PPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPP........................................PPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

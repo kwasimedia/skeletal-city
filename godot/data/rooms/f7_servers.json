@@ -1,0 +1,101 @@
+{
+ "id": "f7_servers",
+ "name": "Server Galleries",
+ "area": "summit",
+ "floor": 7,
+ "gx": 5,
+ "gy": 41,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_systems",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 26,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 44,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "wraith",
+   "x": 14,
+   "y": 11
+  },
+  {
+   "type": "guard",
+   "x": 20,
+   "y": 11,
+   "facing": -1
+  },
+  {
+   "type": "wraith",
+   "x": 32,
+   "y": 11
+  },
+  {
+   "type": "guard",
+   "x": 40,
+   "y": 11,
+   "facing": -1
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":1,"cx":6,"cy":41,"to":"f7_restricted","hidden":true},
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 5,
+   "cy": 41,
+   "to": "f7_antechamber"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 6,
+   "cy": 41,
+   "to": "f7_arbiter"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP...PPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP...PPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP...................................=====....PP",
+   "PP................======......................PP",
+   "................................................",
+   ".........======........PP...======..............",
+   ".......................PP.......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

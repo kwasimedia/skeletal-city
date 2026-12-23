@@ -1,0 +1,109 @@
+{
+ "id": "f6_spine",
+ "name": "Cable Spine",
+ "area": "core",
+ "floor": 6,
+ "gx": 6,
+ "gy": 35,
+ "w": 1,
+ "h": 2,
+ "theme": "relay",
+ "bg": "f6_spine",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 19,
+   "y": 16,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 5,
+   "y": 10,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 2,
+   "y": 19,
+   "w": 6,
+   "h": 6,
+   "action": "lore",
+   "flag": "lore_f6_spine",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Every cable in the tower ends up here. All of them going up.",
+    "@TOBIN: Toward him."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "synapse",
+   "x": 14,
+   "y": 20
+  },
+  {
+   "type": "synapse",
+   "x": 7,
+   "y": 12
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {"side":"T","idx":0,"cx":6,"cy":35,"to":"f6_echo","hidden":true},
+  {
+   "side": "L",
+   "idx": 1,
+   "cx": 6,
+   "cy": 36,
+   "to": "f6_nursery"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 6,
+   "cy": 35,
+   "to": "f6_vault"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 28,
+  "rows": [
+   "PPPPPPPPPPPPPPP...PPPPPP",
+   "PPPPPPPPPPPPPPP...PPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP............=====...PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP......................",
+   "PP......................",
+   "PP......................",
+   "PP.............PPPPPPPPP",
+   "PP....................PP",
+   "PP.......=====........PP",
+   "PP....................PP",
+   "PP.=====..............PP",
+   "PP....................PP",
+   "PP.......=====........PP",
+   "PP....................PP",
+   "PP.............=====..PP",
+   "PP....................PP",
+   "PP.......=====........PP",
+   "......................PP",
+   "...=====..............PP",
+   "......................PP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

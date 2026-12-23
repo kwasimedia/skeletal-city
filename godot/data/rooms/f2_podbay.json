@@ -1,0 +1,111 @@
+{
+	"id": "f2_podbay",
+	"name": "Pod Bay",
+	"area": "processing",
+	"floor": 2,
+	"gx": 4,
+	"gy": 14,
+	"w": 2,
+	"h": 1,
+	"theme": "relay",
+	"bg": "f2_podbay",
+	"props": [
+		{
+			"type": "sign",
+			"x": 666,
+			"y": 52,
+			"text": "PROCESSING",
+			"col": "#38f4ff",
+			"icon": "right"
+		}
+	],
+	"ents": [
+		{
+			"type": "gate",
+			"kind": "shutter",
+			"id": "warden_shutter_l",
+			"x": 1,
+			"y": 8,
+			"h": 3
+		},
+		{
+			"type": "gate",
+			"kind": "shutter",
+			"id": "warden_shutter_r",
+			"x": 46,
+			"y": 8,
+			"h": 3
+		},
+		{
+			"type": "trigger",
+			"x": 29,
+			"y": 2,
+			"w": 2,
+			"h": 9,
+			"action": "warden",
+			"flag": "warden_dead"
+		},
+		{
+			"type": "lamp",
+			"x": 8,
+			"y": 3,
+			"style": "conduit",
+			"drop": "hp",
+			"col": "#38e0d0"
+		},
+		{
+			"type": "lamp",
+			"x": 39,
+			"y": 3,
+			"style": "conduit",
+			"drop": "cell5",
+			"col": "#38e0d0"
+		}
+	],
+	"enemies": [
+		{
+			"type": "warden",
+			"x": 18,
+			"y": 11,
+			"facing": 1,
+			"skipIf": "warden_dead"
+		}
+	],
+	"spawners": [],
+	"doors": [
+		{
+			"side": "L",
+			"idx": 0,
+			"cx": 4,
+			"cy": 14,
+			"to": "f2_racks"
+		},
+		{
+			"side": "R",
+			"idx": 0,
+			"cx": 5,
+			"cy": 14,
+			"to": "f2_processing"
+		}
+	],
+	"tiles": {
+		"width": 48,
+		"height": 14,
+		"rows": [
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"PP............................................PP",
+			"................................................",
+			"......=====..........................=====......",
+			"................................................",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+			"PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+		]
+	}
+}

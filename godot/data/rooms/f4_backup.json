@@ -1,0 +1,77 @@
+{
+ "id": "f4_backup",
+ "name": "Backup Lab",
+ "area": "archive",
+ "floor": 4,
+ "gx": 0,
+ "gy": 30,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f4_vault",
+ "props": [],
+ "ents": [
+  {
+   "type": "ochair",
+   "id": "f4_chair",
+   "x": 5,
+   "y": 11,
+   "facing": 1
+  },
+  {
+   "type": "trigger",
+   "x": 9,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f4_chairs",
+   "speaker": "TOBIN",
+   "lines": [
+    "A whole row of onboarding chairs. Every headrest still warm.",
+    "Whoever was in them got up and walked somewhere. Or got carried."
+   ]
+  },
+  {
+   "type": "lamp",
+   "x": 12,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#4ab0ff"
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 0,
+   "cy": 30,
+   "to": "f4_gallery"
+  }
+ ],
+ "wake_x": 81,
+ "wake_y": 176,
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP......................",
+   "PP............====......",
+   "PP......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "shrine",
+ "name": "Security Floor",
+ "area": "shrine",
+ "gx": 4,
+ "gy": 1,
+ "w": 2,
+ "h": 1,
+ "theme": "cathedral",
+ "bg": "shrine",
+ "props": [],
+ "ents": [
+  {
+   "type": "hazard",
+   "x": 12,
+   "y": 12,
+   "w": 6,
+   "h": 1
+  },
+  {
+   "type": "gate",
+   "kind": "lock",
+   "bare": true,
+   "tex": "obj_security_shutter",
+   "x": 1,
+   "y": 8,
+   "h": 3,
+   "flag": "shortcut",
+   "openSide": "R",
+   "needs": "dash",
+   "openMsg": "Lockdown override. Shortcut to the Atrium open.",
+   "lockMsg": "Override needs kinetic authorisation."
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "shrine_shutter",
+   "bare": true,
+   "tex": "obj_security_shutter",
+   "x": 46,
+   "y": 8,
+   "h": 3,
+   "openIf": "shortcut",
+   "closedIf": "enforcer_dead"
+  },
+  {
+   "type": "trigger",
+   "x": 36,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "shrine_boss",
+   "flag": "enforcer_dead"
+  },
+  {
+   "type": "lamp",
+   "x": 8,
+   "y": 8,
+   "chain": 50,
+   "drop": "hp",
+   "col": "#ffa040"
+  },
+  {
+   "type": "weight",
+   "x": 22,
+   "y": 2,
+   "chain": 72
+  },
+  {
+   "type": "weight",
+   "x": 41,
+   "y": 2,
+   "chain": 72
+  },
+  {
+   "type": "lamp",
+   "x": 25,
+   "y": 6,
+   "chain": 40,
+   "drop": "cell5",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "lamp",
+   "x": 38,
+   "y": 6,
+   "chain": 40,
+   "drop": "cell",
+   "col": "#ff3fd8"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "enforcer",
+   "x": 28,
+   "y": 11,
+   "facing": 1,
+   "skipIf": "enforcer_dead"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GG............................................GG",
+   "GG............................................GG",
+   "GG............................................GG",
+   "GG............................................GG",
+   "GG............................................GG",
+   "GG............................................GG",
+   "................................................",
+   "................................................",
+   "................................................",
+   "GGGGGGGGGGGG......GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGG......GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 4,
+   "cy": 1,
+   "to": "atrium"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 5,
+   "cy": 1,
+   "to": "relay"
+  }
+ ]
+}

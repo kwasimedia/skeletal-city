@@ -1,0 +1,115 @@
+{
+ "id": "f5_arrival",
+ "name": "Executive Arrival",
+ "area": "executive",
+ "floor": 5,
+ "gx": 0,
+ "gy": 24,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f5_lobby",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 22,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ffb040"
+  },
+  {
+   "type": "lamp",
+   "x": 42,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#ffb040"
+  },
+  {
+   "type": "trigger",
+   "x": 17,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_reception",
+   "speaker": "RECEPTIONIST",
+   "lines": [
+    "@RECEPTIONIST: Welcome to Leadership, Mr. Krall. The board has been expecting you.",
+    "@RECEPTIONIST: Your severance is ready. Generous terms. A clean record. A quiet life.",
+    "@TOBIN: Keep it.",
+    "@RECEPTIONIST: Of course. Leadership is listening."
+   ]
+  },
+  {
+   "type": "npc",
+   "id": "npc_receptionist",
+   "sprite": "receptionist",
+   "x": 18.25,
+   "y": 11,
+   "speaker": "RECEPTIONIST",
+   "anim": "idle",
+   "facing": -1,
+   "facePlayer": true,
+   "talk": "receptionist_talk",
+   "front": [
+    [
+     252,
+     150,
+     82,
+     26
+    ]
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 34,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f5_windows",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Look at the windows, Krall. Sunshine. Parks. Clean towers.",
+    "@NORCANA: That isn't the city. The sky outside is black and District Nine is queueing at the gates.",
+    "@NORCANA: The executives paid to never see it. Their glass shows them a postcard."
+   ]
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 1,
+   "cy": 24,
+   "to": "f5_pool"
+  }
+ ],
+ "wake_x": 144,
+ "wake_y": 176,
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP....................................=====...PP",
+   "PP............................................PP",
+   "PP............................======............",
+   "PP..............................................",
+   "PP..............................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

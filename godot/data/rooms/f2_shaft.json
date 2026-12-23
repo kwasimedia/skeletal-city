@@ -1,0 +1,111 @@
+{
+ "id": "f2_shaft",
+ "name": "Assembly Shaft",
+ "area": "assembly",
+ "floor": 2,
+ "gx": 1,
+ "gy": 13,
+ "w": 1,
+ "h": 2,
+ "theme": "relay",
+ "bg": "f2_assembly",
+ "props": [],
+ "ents": [
+  {
+   "type": "lift",
+   "x": 18,
+   "y": 25,
+   "y2": 11,
+   "w": 3,
+   "speed": 0.8
+  },
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 17,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 5,
+   "style": "conduit",
+   "drop": "cell",
+   "col": "#38e0d0"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "tagdrone",
+   "x": 12,
+   "y": 18
+  },
+  {
+   "type": "tagdrone",
+   "x": 16,
+   "y": 8
+  }
+ ],
+ "spawners": [
+  {
+   "type": "drudge",
+   "y": 25,
+   "x0": 3,
+   "x1": 20,
+   "max": 2,
+   "every": 180
+  }
+ ],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 1,
+   "cx": 1,
+   "cy": 14,
+   "to": "f2_racks"
+  },
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 1,
+   "cy": 13,
+   "to": "f2_chamber"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 28,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "......................PP",
+   "......................PP",
+   "......................PP",
+   "PPPPPPPPP.............PP",
+   "PP....................PP",
+   "PP......=====.........PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP............=====...PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....=====...........PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP............=====.....",
+   "PP......................",
+   "PP......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

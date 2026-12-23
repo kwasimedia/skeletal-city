@@ -1,0 +1,125 @@
+{
+ "id": "f7_roof",
+ "name": "Helipad Rooftop",
+ "area": "summit",
+ "floor": 7,
+ "gx": 10,
+ "gy": 40,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_roof",
+ "props": [],
+ "ents": [
+  {
+   "type": "setpiece",
+   "tex": "obj_roof_gate",
+   "x": 629,
+   "y": 176
+  },
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 37,
+   "y": 3,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "sereya_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "sereya_shutter_r",
+   "x": 44,
+   "y": 8,
+   "h": 3,
+   "bare": true,
+   "tex": "obj_roof_shutter",
+   "vtop": 72,
+   "vw": 30
+  },
+  {
+   "type": "trigger",
+   "x": 12,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "sereya",
+   "flag": "sereya_dead"
+  },
+  {
+   "type": "trigger",
+   "x": 9,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_roof",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Top of the world, Krall. She's up here. Nowhere left to run.",
+    "@TOBIN: Good. I'm tired of chasing."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "brute",
+   "x": 30,
+   "y": 11,
+   "skipIf": "sereya_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 10,
+   "cy": 40,
+   "to": "f7_access"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 11,
+   "cy": 40,
+   "to": "f7_overlook"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "PP..............................................",
+   "................................................",
+   "................................................",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

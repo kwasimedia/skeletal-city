@@ -1,0 +1,197 @@
+---
+import { REPO, RELEASES, href } from '../lib/site';
+const year = 2026;
+---
+<footer class="site-footer">
+  <div class="container site-footer__top">
+    <div class="site-footer__brand">
+      <a class="site-footer__logo" href={href('/')} aria-label="Skeletal City — home">
+        <img src={href('/images/icon.png')} width="36" height="36" alt="" />
+        <span>Skeletal City</span>
+      </a>
+      <p>A neon gothic action-platformer about climbing a tower that deserves what's coming to it.</p>
+      <p class="site-footer__signal">
+        <span aria-hidden="true"></span> SIGNAL LIVE // WEB BUILD ONLINE
+      </p>
+    </div>
+
+    <nav class="site-footer__cols" aria-label="Footer">
+      <div>
+        <h2>Play</h2>
+        <ul>
+          <li><a href={href('/play/')}>In your browser</a></li>
+          <li><a href={RELEASES} target="_blank" rel="noopener noreferrer">Windows build</a></li>
+          <li><a href={href('/#screens')}>Screenshots</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Discover</h2>
+        <ul>
+          <li><a href={href('/#game')}>The game</a></li>
+          <li><a href={href('/#tower')}>The tower</a></li>
+          <li><a href={href('/devlog/')}>Devlog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Info</h2>
+        <ul>
+          <li><a href={href('/press/')}>Press kit</a></li>
+          <li><a href={href('/credits/')}>Credits &amp; licenses</a></li>
+          <li><a href={REPO} target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="container site-footer__bottom">
+    <p>© {year} Skeletal City. All rights reserved.</p>
+    <p>Built with Godot 4.8 <span aria-hidden="true">·</span> No trackers <span aria-hidden="true">·</span> <a href={href('/credits/')}>Third-party notices</a></p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: relative;
+    padding: clamp(52px, 7vw, 88px) 0 1.65rem;
+    border-top: 1px solid var(--line);
+    background:
+      linear-gradient(180deg, rgba(13, 10, 28, 0.4), rgba(4, 4, 10, 0.86)),
+      var(--bg-deep);
+  }
+
+  .site-footer::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: min(28vw, 340px);
+    height: 1px;
+    background: linear-gradient(90deg, var(--magenta), transparent);
+  }
+
+  .site-footer__top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.35fr);
+    gap: clamp(2.2rem, 6vw, 6.5rem);
+    padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .site-footer__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--text);
+    font-family: var(--font-display);
+    font-size: 1.74rem;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .site-footer__logo img {
+    border: 1px solid rgba(var(--cyan-rgb), 0.35);
+    image-rendering: pixelated;
+  }
+
+  .site-footer__brand p {
+    max-width: 32ch;
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+    line-height: 1.65;
+  }
+
+  .site-footer__brand .site-footer__signal {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 1.45rem;
+    color: var(--faint);
+    font-family: var(--font-pixel);
+    font-size: 0.52rem;
+    letter-spacing: 0.035em;
+    line-height: 1.8;
+  }
+
+  .site-footer__signal span {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 12px rgba(149, 240, 176, 0.75);
+  }
+
+  .site-footer__cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .site-footer__cols h2 {
+    margin: 0 0 0.95rem;
+    color: var(--cyan);
+    font-family: var(--font-pixel);
+    font-size: 0.55rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    line-height: 1.7;
+  }
+
+  .site-footer__cols ul {
+    display: grid;
+    gap: 0.48rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .site-footer__cols a {
+    color: var(--muted);
+    font-size: 0.87rem;
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+
+  .site-footer__cols a:hover {
+    color: var(--text);
+  }
+
+  .site-footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.6rem 1.5rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.63rem;
+    letter-spacing: 0.015em;
+  }
+
+  .site-footer__bottom p {
+    margin: 0;
+  }
+
+  .site-footer__bottom a {
+    text-decoration: none;
+  }
+
+  .site-footer__bottom a:hover {
+    color: var(--cyan);
+  }
+
+  @media (max-width: 780px) {
+    .site-footer__top {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .site-footer__cols {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

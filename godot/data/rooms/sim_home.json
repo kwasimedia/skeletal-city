@@ -1,0 +1,194 @@
+{
+ "id": "sim_home",
+ "name": "Krall Apartment",
+ "area": "sim",
+ "floor": 3,
+ "gx": 0,
+ "gy": 20,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "sim_home",
+ "props": [],
+ "enemies": [],
+ "spawners": [],
+ "doors": [],
+ "wake_x": 224,
+ "wake_y": 208,
+ "simfx": {
+  "window": {
+   "x": 153,
+   "y": 114,
+   "w": 86,
+   "h": 67
+  },
+  "screen": [
+   260,
+   157,
+   25,
+   16
+  ],
+  "mirror": {
+   "x": 136,
+   "y": 186,
+   "w": 8,
+   "h": 19
+  },
+  "box": [
+   0,
+   0,
+   384,
+   216
+  ],
+  "lights": [
+   [
+    85,
+    142,
+    "#ffc070",
+    26,
+    0.2
+   ],
+   [
+    90,
+    44,
+    "#ffb060",
+    30,
+    0.18
+   ],
+   [
+    234,
+    188,
+    "#ffb060",
+    22,
+    0.18
+   ],
+   [
+    272,
+    165,
+    "#7fd8ff",
+    14,
+    0.12
+   ]
+  ]
+ },
+ "ents": [
+  {
+   "type": "trigger",
+   "x": 8.31,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_mirror",
+   "speaker": "TOBIN",
+   "lines": [
+    "My face in the mirror. No scar. Clean, like before that night.",
+    "...There. It just flickered in. Like the glass remembered late."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 6.06,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_mugs",
+   "speaker": "TOBIN",
+   "lines": [
+    "Two mugs, both still warm. An Ostrander-Kiel re-hire contract under one of them.",
+    "It's already signed. My name. Not my handwriting."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 10.5,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_window",
+   "speaker": "TOBIN",
+   "lines": [
+    "Ostrander-Kiel's ad screens over the Spire. Same ones I walked under tonight.",
+    "Two years ago they hadn't been built yet."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 16.5,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_news",
+   "speaker": "TOBIN",
+   "lines": [
+    "The news feed. OSTRANDER-KIEL WELCOMES FORTY THOUSAND NEW HIRES.",
+    "The date in the corner is the night Zaeden died. The night I got this scar.",
+    "It's running as today's broadcast."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 21.75,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_coat",
+   "speaker": "TOBIN",
+   "lines": [
+    "My ID's in the coat pocket. WARD NINE SECURITY. TOBIN KRALL.",
+    "Zaeden's photo is clipped behind it. Faded almost white, like it's sat in the sun for years."
+   ]
+  },
+  {
+   "type": "trigger",
+   "x": 18.12,
+   "y": 9,
+   "w": 1,
+   "h": 4,
+   "action": "lore",
+   "flag": "lore_sim_door",
+   "speaker": "ZAEDEN",
+   "lines": [
+    "@ZAEDEN: I'll be down at Mae's, Krall. Corner booth.",
+    "@ZAEDEN: Don't keep me waiting. Or do. Take your time. Hurry."
+   ]
+  },
+  {
+   "type": "doorway",
+   "id": "home_door",
+   "x": 20.12,
+   "y": 13,
+   "targetRoom": "sim_hall",
+   "target": "hall_home",
+   "needs": "sim_awake",
+   "speaker": "ZAEDEN",
+   "locked": [
+    "Not yet, Krall. Finish your coffee."
+   ]
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "P......................P",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

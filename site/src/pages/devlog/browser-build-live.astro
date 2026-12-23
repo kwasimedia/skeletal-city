@@ -1,0 +1,58 @@
+---
+import DevlogPost from '../../layouts/DevlogPost.astro';
+import { href } from '../../lib/site';
+---
+<DevlogPost
+  title="The Rain Gate is open: Skeletal City is live in your browser"
+  description="The whole seven-floor game now runs on the website. What is in the web build, how it works, and the few things to know before your first climb."
+  displayDate="December 22, 2026"
+  tag="Release"
+>
+  <p>
+    Skeletal City is now playable in your browser. No installer, no launcher — head to the
+    <a href={href('/play/')}>play page</a>, press Start game, and climb.
+  </p>
+
+  <h2>What is in it</h2>
+  <p>
+    The browser build is the real thing, not a cut-down demo: all seven floors and 88 rooms, every boss and
+    sub-boss, the eight sub-weapons and five traversal powers, the full opening film, music, controller support
+    and the same save system. Your progress is kept in your browser on this device, so finishing a session and
+    coming back later works the way you would hope.
+  </p>
+  <p>
+    The Windows version is still available from
+    <a href="https://github.com/kwasimedia/skeletal-city/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>.
+    Saves do not move between the browser and Windows builds.
+  </p>
+
+  <h2>How it is put together</h2>
+  <p>
+    The game is made in <strong>Godot 4.8</strong> and exported using its GL Compatibility Web target. This is a
+    single-threaded WebAssembly export, which means it does not need special cross-origin isolation headers to run
+    on GitHub Pages. The site, the export and the deployment all come from the same repository.
+  </p>
+  <p>
+    The download is roughly 390 MB: about 32 MB of WebAssembly engine plus around 360 MB of game data. That is the
+    full soundtrack, sound effects, sprites and rooms — not a small teaser. The loading bar under the play page
+    shows real download progress. Once the files are in your browser cache, later loads are much quicker.
+  </p>
+
+  <h2>Before you press start</h2>
+  <ul>
+    <li><strong>Use a desktop browser.</strong> The game needs a keyboard or a controller. There are no touch controls.</li>
+    <li><strong>WebGL 2 is required.</strong> A recent Chrome, Edge, Firefox or Safari should have it. If the gate will not open, try the Windows build.</li>
+    <li><strong>Be patient once.</strong> The first load is the big one. The bar is telling the truth.</li>
+    <li><strong>Click inside the game</strong> before using the keyboard. Press <code>F11</code> or the Fullscreen button when you want the whole screen.</li>
+    <li><strong>Holding Esc skips the opening film.</strong> Only the opening — the rest of the tower still has to be earned.</li>
+  </ul>
+
+  <h2>What is next</h2>
+  <p>
+    Fixes and notes will land here in the devlog. If something breaks, the best place to say so is the
+    <a href="https://github.com/kwasimedia/skeletal-city/issues" target="_blank" rel="noopener noreferrer">issue tracker</a>.
+    The source and the full build pipeline are in the
+    <a href="https://github.com/kwasimedia/skeletal-city" target="_blank" rel="noopener noreferrer">GitHub repository</a>.
+  </p>
+  <p>The Rain Gate is open. Step into it.</p>
+</DevlogPost>

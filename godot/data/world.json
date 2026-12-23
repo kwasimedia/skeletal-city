@@ -1,0 +1,829 @@
+{
+ "tileSize": 16,
+ "screenTiles": [
+  24,
+  14
+ ],
+ "viewport": [
+  384,
+  216
+ ],
+ "doorRows": [
+  8,
+  9,
+  10
+ ],
+ "doorCols": [
+  10,
+  11,
+  12,
+  13
+ ],
+ "tileLegend": {
+  ".": "empty",
+  "B": "brick",
+  "F": "floor",
+  "S": "stone",
+  "G": "gothic stone",
+  "R": "riveted steel",
+  "P": "panel",
+  "K": "dark stone",
+  "=": "one-way platform",
+  "/": "slope up-right",
+  "\\": "slope up-left"
+ },
+ "rooms": [
+  {
+   "id": "gate",
+   "name": "Rain Gate",
+   "area": "gate",
+   "gx": 0,
+   "gy": 1,
+   "w": 2,
+   "h": 1,
+   "theme": "city"
+  },
+  {
+   "id": "cache",
+   "name": "Maintenance Cache",
+   "area": "catacombs",
+   "gx": 0,
+   "gy": 2,
+   "w": 1,
+   "h": 1,
+   "theme": "catacomb"
+  },
+  {
+   "id": "atrium",
+   "name": "Grand Lobby",
+   "area": "atrium",
+   "gx": 2,
+   "gy": 0,
+   "w": 2,
+   "h": 2,
+   "theme": "foundry"
+  },
+  {
+   "id": "chapel",
+   "name": "Wellness Chapel",
+   "area": "chapel",
+   "gx": 4,
+   "gy": 0,
+   "w": 3,
+   "h": 1,
+   "theme": "cathedral"
+  },
+  {
+   "id": "catacombs",
+   "name": "Coolant Catacombs",
+   "area": "catacombs",
+   "gx": 3,
+   "gy": 2,
+   "w": 3,
+   "h": 2,
+   "theme": "catacomb"
+  },
+  {
+   "id": "sump",
+   "name": "Blackwater Sump",
+   "area": "catacombs",
+   "gx": 4, "gy": 4, "w": 1, "h": 1,
+   "theme": "catacomb"
+  },
+  {
+   "id": "relay",
+   "name": "Broadcast Relay",
+   "area": "relay",
+   "gx": 6,
+   "gy": 1,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "relay_maintenance",
+   "name": "Relay Maintenance",
+   "area": "relay",
+   "gx": 7,
+   "gy": 2,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "relay_switchgear",
+   "name": "Switchgear Room",
+   "area": "relay",
+   "gx": 8,
+   "gy": 3,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "relay_dispatch",
+   "name": "Service Dispatch",
+   "area": "relay",
+   "gx": 9,
+   "gy": 3,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "shrine",
+   "name": "Security Floor",
+   "area": "shrine",
+   "gx": 4,
+   "gy": 1,
+   "w": 2,
+   "h": 1,
+   "theme": "cathedral"
+  },
+  {
+   "id": "spire",
+   "name": "Executive Lift",
+   "area": "spire",
+   "gx": 7,
+   "gy": 0,
+   "w": 1,
+   "h": 2,
+   "theme": "shaft"
+  },
+  {
+   "id": "signal_junction",
+   "name": "Signal Junction",
+   "area": "spire",
+   "gx": 8, "gy": 1, "w": 1, "h": 2,
+   "theme": "shaft"
+  },
+  {
+   "id": "transmission_crown",
+   "name": "Transmission Crown",
+   "area": "spire",
+   "gx": 9, "gy": 1, "w": 1, "h": 1,
+   "theme": "shaft"
+  },
+  {
+   "id": "choir",
+   "name": "Choir Loft",
+   "area": "boss",
+   "gx": 8,
+   "gy": 0,
+   "w": 1,
+   "h": 1,
+   "theme": "choir"
+  },
+  {
+   "id": "f2_intake",
+   "name": "Intake Concourse",
+   "area": "onboarding",
+   "floor": 2,
+   "gx": 0,
+   "gy": 12,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_suites",
+   "name": "Onboarding Suites",
+   "area": "onboarding",
+   "floor": 2,
+   "gx": 3,
+   "gy": 12,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_sorting",
+   "name": "Sorting Line",
+   "area": "onboarding",
+   "floor": 2,
+   "gx": 5,
+   "gy": 12,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_foreman", "name": "Press Control", "area": "onboarding",
+   "floor": 2, "gx": 4, "gy": 11, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_diverter", "name": "Diverter Line", "area": "onboarding",
+   "floor": 2, "gx": 5, "gy": 11, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_conveyor", "name": "Upper Conveyor", "area": "onboarding",
+   "floor": 2, "gx": 6, "gy": 11, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_lockers",
+   "name": "Staff Lockers",
+   "area": "staff",
+   "floor": 2,
+   "gx": 8,
+   "gy": 12,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_payroll",
+   "name": "Payroll Office",
+   "area": "staff",
+   "floor": 2,
+   "gx": 8,
+   "gy": 11,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_accounts", "name": "Restricted Accounts", "area": "staff",
+   "floor": 2, "gx": 9, "gy": 11, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_strongroom", "name": "Executive Strongroom", "area": "staff",
+   "floor": 2, "gx": 10, "gy": 11, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_processing",
+   "name": "Processing Hall",
+   "area": "processing",
+   "floor": 2,
+   "gx": 6,
+   "gy": 13,
+   "w": 3,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_podbay",
+   "name": "Pod Bay",
+   "area": "processing",
+   "floor": 2,
+   "gx": 4,
+   "gy": 14,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_flood", "name": "Submerged Processing", "area": "processing",
+   "floor": 2, "gx": 9, "gy": 14, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_observation", "name": "Observation Zero", "area": "processing",
+   "floor": 2, "gx": 10, "gy": 14, "w": 1, "h": 1, "theme": "relay"
+  },
+  {
+   "id": "f2_racks",
+   "name": "Dormant Racks",
+   "area": "assembly",
+   "floor": 2,
+   "gx": 2,
+   "gy": 14,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_shaft",
+   "name": "Assembly Shaft",
+   "area": "assembly",
+   "floor": 2,
+   "gx": 1,
+   "gy": 13,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f2_chamber",
+   "name": "Assembly Chamber",
+   "area": "assembly",
+   "floor": 2,
+   "gx": 0,
+   "gy": 13,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "sim_home",
+   "name": "Krall Apartment",
+   "area": "sim",
+   "floor": 3,
+   "gx": 0,
+   "gy": 20,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "sim_hall",
+   "name": "Block Hallway",
+   "area": "sim",
+   "floor": 3,
+   "gx": 2,
+   "gy": 20,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "sim_street",
+   "name": "Ward Nine Street",
+   "area": "sim",
+   "floor": 3,
+   "gx": 4,
+   "gy": 20,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "sim_diner",
+   "name": "Mae's All-Night",
+   "area": "sim",
+   "floor": 3,
+   "gx": 6,
+   "gy": 20,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "sim_plaza",
+   "name": "Broadcast Plaza",
+   "area": "sim",
+   "floor": 3,
+   "gx": 8,
+   "gy": 20,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_backup",
+   "name": "Backup Lab",
+   "area": "archive",
+   "floor": 4,
+   "gx": 0,
+   "gy": 30,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_gallery",
+   "name": "Retention Gallery",
+   "area": "archive",
+   "floor": 4,
+   "gx": 1,
+   "gy": 30,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_stacks",
+   "name": "Record Stacks",
+   "area": "archive",
+   "floor": 4,
+   "gx": 4,
+   "gy": 29,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_workshop", "name": "Reclamation Workshop", "area": "archive",
+   "floor": 4, "gx": 3, "gy": 28, "w": 1, "h": 2, "theme": "relay"
+  },
+  {
+   "id": "f4_reading",
+   "name": "Reading Room",
+   "area": "archive",
+   "floor": 4,
+   "gx": 4,
+   "gy": 28,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_legacy",
+   "name": "Founder's Legacy Hall",
+   "area": "archive",
+   "floor": 4,
+   "gx": 5,
+   "gy": 28,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_coldvault",
+   "name": "Cold Vault",
+   "area": "archive",
+   "floor": 4,
+   "gx": 8,
+   "gy": 28,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_consent",
+   "name": "Consent Vault",
+   "area": "archive",
+   "floor": 4,
+   "gx": 10,
+   "gy": 28,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_continuity",
+   "name": "Continuity Lab",
+   "area": "archive",
+   "floor": 4,
+   "gx": 12,
+   "gy": 28,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f4_secret",
+   "name": "Unfiled Records",
+   "area": "archive",
+   "floor": 4,
+   "gx": 5,
+   "gy": 29,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id":"f4_riser","name":"Index Riser","area":"archive","floor":4,"gx":14,"gy":27,"w":1,"h":2,"theme":"relay"
+  },
+  {
+   "id":"f4_redaction","name":"Restricted Index","area":"archive","floor":4,"gx":15,"gy":27,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f4_stock","name":"Private Stock","area":"archive","floor":4,"gx":2,"gy":29,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id": "f4_lift",
+   "name": "Executive Lift",
+   "area": "archive",
+   "floor": 4,
+   "gx": 13,
+   "gy": 28,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_arrival",
+   "name": "Executive Arrival",
+   "area": "executive",
+   "floor": 5,
+   "gx": 0,
+   "gy": 24,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_pool",
+   "name": "Assistant Pool",
+   "area": "executive",
+   "floor": 5,
+   "gx": 2,
+   "gy": 24,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_garden",
+   "name": "Sky Garden",
+   "area": "executive",
+   "floor": 5,
+   "gx": 3,
+   "gy": 24,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id":"f5_conservatory","name":"Private Conservatory","area":"executive","floor":5,"gx":3,"gy":23,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f5_audit","name":"Settlement Vault","area":"executive","floor":5,"gx":5,"gy":23,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f5_clearing","name":"Clearing House","area":"executive","floor":5,"gx":6,"gy":23,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id": "f5_trading",
+   "name": "Trading Floor",
+   "area": "executive",
+   "floor": 5,
+   "gx": 6,
+   "gy": 24,
+   "w": 3,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_collection",
+   "name": "Private Collection",
+   "area": "executive",
+   "floor": 5,
+   "gx": 9,
+   "gy": 24,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_office",
+   "name": "Sereya's Office",
+   "area": "executive",
+   "floor": 5,
+   "gx": 11,
+   "gy": 24,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_security",
+   "name": "Security Suite",
+   "area": "executive",
+   "floor": 5,
+   "gx": 12,
+   "gy": 24,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_boardroom",
+   "name": "Boardroom",
+   "area": "executive",
+   "floor": 5,
+   "gx": 14,
+   "gy": 24,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f5_corelift",
+   "name": "Core Lift",
+   "area": "executive",
+   "floor": 5,
+   "gx": 16,
+   "gy": 24,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_landing",
+   "name": "Lift Landing",
+   "area": "core",
+   "floor": 6,
+   "gx": 0,
+   "gy": 36,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id":"f6_annex","name":"Unlisted Exhibits","area":"core","floor":6,"gx":1,"gy":35,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f6_echo","name":"Return Line","area":"core","floor":6,"gx":6,"gy":34,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id": "f6_memorial",
+   "name": "Founder's Memorial",
+   "area": "core",
+   "floor": 6,
+   "gx": 1,
+   "gy": 36,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_galleries",
+   "name": "Crew Galleries",
+   "area": "core",
+   "floor": 6,
+   "gx": 3,
+   "gy": 36,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id":"f6_containment","name":"Containment Three","area":"core","floor":6,"gx":5,"gy":35,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id": "f6_nursery",
+   "name": "Pod Nursery",
+   "area": "core",
+   "floor": 6,
+   "gx": 5,
+   "gy": 36,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_spine",
+   "name": "Cable Spine",
+   "area": "core",
+   "floor": 6,
+   "gx": 6,
+   "gy": 35,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_vault",
+   "name": "Coolant Vault",
+   "area": "core",
+   "floor": 6,
+   "gx": 7,
+   "gy": 35,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_checkpoint",
+   "name": "Checkpoint",
+   "area": "core",
+   "floor": 6,
+   "gx": 9,
+   "gy": 35,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_antechamber",
+   "name": "Antechamber",
+   "area": "core",
+   "floor": 6,
+   "gx": 10,
+   "gy": 35,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f6_core",
+   "name": "Brain Core",
+   "area": "core",
+   "floor": 6,
+   "gx": 11,
+   "gy": 35,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id":"f7_restricted","name":"Restricted Servers","area":"summit","floor":7,"gx":6,"gy":40,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f7_rehearsal","name":"Rehearsal Hall","area":"summit","floor":7,"gx":5,"gy":40,"w":1,"h":1,"theme":"relay"
+  },
+  {
+   "id":"f7_mast","name":"Silent Mast","area":"summit","floor":7,"gx":8,"gy":39,"w":1,"h":2,"theme":"relay"
+  },
+  {
+   "id": "f7_landing",
+   "name": "Storm Landing",
+   "area": "summit",
+   "floor": 7,
+   "gx": 0,
+   "gy": 42,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_stairwell",
+   "name": "Storm Lift",
+   "area": "summit",
+   "floor": 7,
+   "gx": 1,
+   "gy": 41,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_catwalks",
+   "name": "Maintenance Catwalks",
+   "area": "summit",
+   "floor": 7,
+   "gx": 2,
+   "gy": 41,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_antechamber",
+   "name": "Systems Antechamber",
+   "area": "summit",
+   "floor": 7,
+   "gx": 4,
+   "gy": 41,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_servers",
+   "name": "Server Galleries",
+   "area": "summit",
+   "floor": 7,
+   "gx": 5,
+   "gy": 41,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_arbiter",
+   "name": "Arbiter's Gate",
+   "area": "summit",
+   "floor": 7,
+   "gx": 7,
+   "gy": 41,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_throne",
+   "name": "Control Throne",
+   "area": "summit",
+   "floor": 7,
+   "gx": 8,
+   "gy": 41,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_access",
+   "name": "Roof Access",
+   "area": "summit",
+   "floor": 7,
+   "gx": 9,
+   "gy": 40,
+   "w": 1,
+   "h": 2,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_roof",
+   "name": "Helipad Rooftop",
+   "area": "summit",
+   "floor": 7,
+   "gx": 10,
+   "gy": 40,
+   "w": 2,
+   "h": 1,
+   "theme": "relay"
+  },
+  {
+   "id": "f7_overlook",
+   "name": "The Overlook",
+   "area": "summit",
+   "floor": 7,
+   "gx": 12,
+   "gy": 40,
+   "w": 1,
+   "h": 1,
+   "theme": "relay"
+  }
+ ]
+}

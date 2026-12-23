@@ -1,0 +1,102 @@
+{
+ "id": "f4_coldvault",
+ "name": "Cold Vault",
+ "area": "archive",
+ "floor": 4,
+ "gx": 8,
+ "gy": 28,
+ "w": 2,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f4_vault",
+ "props": [],
+ "ents": [
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "custodian_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "custodian_shutter_r",
+   "x": 46,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 20,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "custodian",
+   "flag": "custodian_dead"
+  },
+  {
+   "type": "lamp",
+   "x": 6,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#4ab0ff"
+  },
+  {
+   "type": "lamp",
+   "x": 41,
+   "y": 3,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#4ab0ff"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "custodian",
+   "x": 32,
+   "y": 11,
+   "facing": -1,
+   "skipIf": "custodian_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 8,
+   "cy": 28,
+   "to": "f4_legacy"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 9,
+   "cy": 28,
+   "to": "f4_consent"
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "PP............................................PP",
+   "................................................",
+   "........=====......................=====........",
+   "................................................",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

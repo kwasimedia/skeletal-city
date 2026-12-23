@@ -1,0 +1,76 @@
+{
+ "id": "f6_landing",
+ "name": "Lift Landing",
+ "area": "core",
+ "floor": 6,
+ "gx": 0,
+ "gy": 36,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f6_memorial",
+ "props": [],
+ "ents": [
+  {
+   "type": "save",
+   "x": 14,
+   "y": 11
+  },
+  {
+   "type": "lamp",
+   "x": 8,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 9,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f6_arrive",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: No staff. No guards. No cameras. Nobody comes up here, Krall.",
+    "@TOBIN: It's quiet. Like a hospital at night.",
+    "@NORCANA: It's his floor. Everything above Leadership is Adryel Ostrander."
+   ]
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 0,
+   "cy": 36,
+   "to": "f6_memorial"
+  }
+ ],
+ "wake_x": 64,
+ "wake_y": 176,
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP......................",
+   "PP......................",
+   "PP......................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

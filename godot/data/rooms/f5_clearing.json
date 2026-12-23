@@ -1,0 +1,26 @@
+{
+ "id":"f5_clearing","name":"Clearing House","area":"executive","floor":5,"gx":6,"gy":23,"w":1,"h":1,"theme":"relay","bg":"f5_trading",
+ "props":[],"stairs":[],"spawners":[],"enemies":[],
+ "ents":[
+  {"type":"gate","kind":"lock","x":1,"y":8,"h":3,"flag":"settlement_open","needs":"got_override_badge","openSide":"R","bare":true,"tex":"obj_security_shutter","vtop":128,"vw":20,"lockMsg":"SETTLEMENT VAULT: EXECUTIVE BADGE REQUIRED.","openMsg":"CHARLEZ / OVERRIDE ACCEPTED."},
+  {"type":"trigger","action":"lore","x":8,"y":8,"w":4,"h":3,"flag":"lore_clearing","speaker":"AUDITOR / STAFF NOTICE",
+   "lines":["The board can sell a district in three seconds. I have to sign for every person in it.","I will be in the vault until every name balances. Send no more guards."]}
+ ],
+ "doors":[{"side":"L","idx":0,"cx":6,"cy":23,"to":"f5_audit"},{"side":"B","idx":0,"cx":6,"cy":23,"to":"f5_trading"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "......................PP",
+  "......................PP",
+  "......................PP",
+  "PPPPPPPPPPPPPPPPPP....PP",
+  "PPPPPPPPPPPPPPPPPP....PP",
+  "PPPPPPPPPPPPPPPPPP====PP"
+ ]}
+}

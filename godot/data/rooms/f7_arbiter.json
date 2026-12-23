@@ -1,0 +1,115 @@
+{
+ "id": "f7_arbiter",
+ "name": "Arbiter's Gate",
+ "area": "summit",
+ "floor": 7,
+ "gx": 7,
+ "gy": 41,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_systems",
+ "props": [],
+ "ents": [
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "lamp",
+   "x": 20,
+   "y": 4,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "arbiter_shutter_l",
+   "x": 1,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "gate",
+   "kind": "shutter",
+   "id": "arbiter_shutter_r",
+   "x": 22,
+   "y": 8,
+   "h": 3
+  },
+  {
+   "type": "trigger",
+   "x": 8,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "arbiter",
+   "flag": "arbiter_dead"
+  },
+  {
+   "type": "trigger",
+   "x": 6,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_gate",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: Her last checkpoint. The guard post is empty.",
+    "@TOBIN: She took them all up with her. Keep moving."
+   ]
+  }
+ ],
+ "enemies": [
+  {
+   "type": "arbiter",
+   "x": 16,
+   "y": 11,
+   "skipIf": "arbiter_dead"
+  }
+ ],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 7,
+   "cy": 41,
+   "to": "f7_servers"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 7,
+   "cy": 41,
+   "to": "f7_throne"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

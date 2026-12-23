@@ -1,0 +1,33 @@
+{
+ "id":"f5_conservatory","name":"Private Conservatory","area":"executive","floor":5,"gx":3,"gy":23,"w":1,"h":1,"theme":"relay","bg":"f5_garden",
+ "props":[],"stairs":[],"spawners":[],"enemies":[],
+ "ents":[
+  {"type":"setpiece","tex":"obj_pedestal","x":202,"y":176},
+  {"type":"trigger","action":"lore","flag":"lore_ostranders","speaker":"OSTRANDER / GROWTH LOG",
+   "x":12,"y":8,"w":3,"h":3,"lines":[
+    "Sereya, you were right. The little tree took root. I put your name on the brass plate, just as you asked. — Dad",
+    "WATER ALLOCATION DENIED. Residential reserve below minimum. Override signed: A. Ostrander.",
+    "Dad, I asked you to save the tree. I didn't ask you to take their water. — S.",
+    "HANDWRITTEN ON THE BACK: Disconnected the mist line. The coil's under the tree. I'll bring a cup up every morning.",
+    "@TOBIN: Somebody kept coming back."
+   ]},
+  {"type":"sealed_pickup","kind":"maxmp","x":19,"y":9.75,"flag":"got_garden_coil","requiresFlag":"lore_ostranders"}
+ ],
+ "doors":[{"side":"B","idx":0,"cx":3,"cy":23,"to":"f5_garden"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PPPP..PPPPPPPPPPPPPPPPPP",
+  "PPPP..PPPPPPPPPPPPPPPPPP",
+  "PPPP==PPPPPPPPPPPPPPPPPP"
+ ]}
+}

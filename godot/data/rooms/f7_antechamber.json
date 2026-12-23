@@ -1,0 +1,81 @@
+{
+ "id": "f7_antechamber",
+ "name": "Systems Antechamber",
+ "area": "summit",
+ "floor": 7,
+ "gx": 4,
+ "gy": 41,
+ "w": 1,
+ "h": 1,
+ "theme": "relay",
+ "bg": "f7_systems",
+ "props": [],
+ "ents": [
+  {
+   "type": "save",
+   "x": 12,
+   "y": 11
+  },
+  {
+   "type": "lamp",
+   "x": 19,
+   "y": 4,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38e0d0"
+  },
+  {
+   "type": "trigger",
+   "x": 8,
+   "y": 2,
+   "w": 2,
+   "h": 9,
+   "action": "lore",
+   "flag": "lore_f7_systems",
+   "speaker": "NORCANA",
+   "lines": [
+    "@NORCANA: This is it. The real thing. Not a sim, not a memory. The switches that run the city.",
+    "@TOBIN: Every light, every door, every lift.",
+    "@NORCANA: And every implant. Including yours."
+   ]
+  }
+ ],
+ "enemies": [],
+ "spawners": [],
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 4,
+   "cy": 41,
+   "to": "f7_catwalks"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 4,
+   "cy": 41,
+   "to": "f7_servers"
+  }
+ ],
+ "tiles": {
+  "width": 24,
+  "height": 14,
+  "rows": [
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "PP....................PP",
+   "........................",
+   "........................",
+   "........................",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP",
+   "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ]
+ }
+}

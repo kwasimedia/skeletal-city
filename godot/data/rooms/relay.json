@@ -1,0 +1,168 @@
+{
+ "id": "relay",
+ "name": "Broadcast Relay",
+ "area": "relay",
+ "gx": 6,
+ "gy": 1,
+ "w": 1,
+ "h": 2,
+ "theme": "relay",
+ "bg": "relay",
+ "save": true,
+ "stairs": [
+  {
+   "x": 6,
+   "y": 25,
+   "len": 7,
+   "dir": 1
+  },
+  {
+   "x": 17,
+   "y": 18,
+   "len": 7,
+   "dir": -1
+  }
+ ],
+ "props": [
+  {
+   "type": "holo",
+   "x": 144,
+   "y": 320,
+   "w": 48,
+   "h": 14,
+   "col": "#38f4ff",
+   "text": "RELAY"
+  },
+  {
+   "type": "sign",
+   "x": 48,
+   "y": 128,
+   "text": "WEST",
+   "col": "#ffa040"
+  },
+  {
+   "type": "sign",
+   "x": 292,
+   "y": 128,
+   "text": "SPIRE",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "glow",
+   "x": 192,
+   "y": 384,
+   "col": "#38f4ff",
+   "r": 80,
+   "a": 0.35
+  }
+ ],
+ "ents": [
+  {
+   "type": "save",
+   "x": 4.5,
+   "y": 25
+  },
+  {
+   "type": "teleport",
+   "x": 19.5,
+   "y": 25,
+   "id": "relay",
+   "target": "atrium",
+   "targetRoom": "atrium"
+  },
+  {
+   "type": "lamp",
+   "x": 4,
+   "y": 9.2,
+   "style": "conduit",
+   "drop": "cell5",
+   "col": "#38f4ff"
+  },
+  {
+   "type": "svclift",
+   "id": "svc_f1",
+   "x": 16.9,
+   "y": 25,
+   "floor": 1
+  },
+  {
+   "type": "jam",
+   "x": 22,
+   "y": 22,
+   "h": 3,
+   "openAfterSlideRight": "relay_maintenance_open"
+  }
+ ],
+ "enemies": [],
+ "tiles": {
+  "width": 24,
+  "height": 28,
+  "rows": [
+   "GGGGGGGGGG....GGGGGGGGGG",
+   "GGGGGGGGGG....GGGGGGGGGG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "........................",
+   "........................",
+   "........................",
+   "SSSSSSSSSS...====SSSSSSS",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG...........SSSSS....GG",
+   "GG....................GG",
+   "GG....................GG",
+   "GG....................GG",
+   "........................",
+   "........................",
+   "........................",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGGGGGGGGGG"
+  ]
+ },
+ "doors": [
+  {
+   "side": "L",
+   "idx": 0,
+   "cx": 6,
+   "cy": 1,
+   "to": "shrine"
+  },
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 6,
+   "cy": 1,
+   "to": "spire"
+  },
+  {
+   "side": "L",
+   "idx": 1,
+   "cx": 6,
+   "cy": 2,
+   "to": "catacombs"
+  },
+  {
+   "side": "R",
+   "idx": 1,
+   "cx": 6,
+   "cy": 2,
+   "to": "relay_maintenance"
+  },
+  {
+   "side": "T",
+   "idx": 0,
+   "cx": 6,
+   "cy": 1,
+   "to": "chapel"
+  }
+ ]
+}

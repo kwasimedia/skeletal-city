@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kwasimedia.github.io/skeletal-city/</loc><priority>1.0</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/play/</loc><priority>0.9</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/press/</loc><priority>0.6</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/credits/</loc><priority>0.3</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/devlog/</loc><priority>0.6</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/devlog/browser-build-live/</loc><priority>0.6</priority></url>
+  <url><loc>https://kwasimedia.github.io/skeletal-city/devlog/seven-floors/</loc><priority>0.6</priority></url>
+</urlset>

@@ -1,0 +1,24 @@
+{
+ "id":"f4_redaction","name":"Restricted Index","area":"archive","floor":4,"gx":15,"gy":27,"w":1,"h":1,"theme":"relay","bg":"f4_vault",
+ "props":[],"stairs":[],"spawners":[],
+ "enemies":[{"type":"redactor","x":17,"y":11,"skipIf":"redactor_down"}],
+ "ents":[{"type":"trigger","x":17,"y":8,"w":4,"h":3,"requiresFlag":"redactor_down","action":"lore","flag":"lore_redacted","speaker":"RESTORED RECORD",
+ "lines":["REQUEST TO WITHDRAW CONSENT. NEAL, ZAEDEN. Received 03:11.","Request deleted 03:12. Employee notified: YES.","@TOBIN: He said no. They just erased it."]}],
+ "doors":[{"side":"L","idx":0,"cx":15,"cy":27,"to":"f4_riser"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "......................PP",
+  "......................PP",
+  "......................PP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

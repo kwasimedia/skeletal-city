@@ -1,0 +1,242 @@
+{
+ "id": "atrium",
+ "name": "Grand Lobby",
+ "area": "atrium",
+ "gx": 2,
+ "gy": 0,
+ "w": 2,
+ "h": 2,
+ "theme": "foundry",
+ "stairs": [
+  {
+   "x": 17,
+   "y": 25,
+   "len": 7,
+   "dir": -1
+  },
+  {
+   "x": 4,
+   "y": 18,
+   "len": 7,
+   "dir": 1
+  }
+ ],
+ "props": [
+  {
+   "type": "sign",
+   "x": 288,
+   "y": 208,
+   "text": "OSTRANDER-KIEL",
+   "col": "#ffa040"
+  },
+  {
+   "type": "sign",
+   "x": 640,
+   "y": 304,
+   "text": "EAST",
+   "col": "#ff3b4e"
+  },
+  {
+   "type": "holo",
+   "x": 576,
+   "y": 208,
+   "w": 44,
+   "h": 22,
+   "col": "#ff3fd8",
+   "text": "LIFT"
+  },
+  {
+   "type": "glow",
+   "x": 384,
+   "y": 384,
+   "col": "#ffa040",
+   "r": 70,
+   "a": 0.3
+  }
+ ],
+ "ents": [
+  {
+   "type": "lift",
+   "x": 26,
+   "y": 25,
+   "y2": 11,
+   "w": 3,
+   "speed": 0.9
+  },
+  {
+   "type": "teleport",
+   "x": 41,
+   "y": 25,
+   "id": "atrium",
+   "target": "relay",
+   "targetRoom": "relay"
+  },
+  {
+   "type": "gate",
+   "kind": "lock",
+   "bare": true,
+   "tex": "obj_security_shutter",
+   "x": 46,
+   "y": 22,
+   "h": 3,
+   "flag": "shortcut",
+   "openSide": "none",
+   "lockMsg": "Sealed. The release is on the other side."
+  },
+  {
+   "type": "lamp",
+   "x": 13.5,
+   "y": 16,
+   "chain": 30,
+   "drop": "sub:grenade",
+   "col": "#9cff6a"
+  },
+  {
+   "type": "lamp",
+   "x": 31,
+   "y": 23.2,
+   "style": "conduit",
+   "drop": "hp",
+   "col": "#ff3fd8"
+  },
+  {
+   "type": "lamp",
+   "x": 16,
+   "y": 9.2,
+   "chain": 40,
+   "drop": "cell5",
+   "col": "#38f4ff"
+  }
+ ],
+ "enemies": [
+  {
+   "type": "revenant",
+   "x": 9,
+   "y": 25
+  },
+  {
+   "type": "revenant",
+   "x": 30,
+   "y": 25,
+   "rise": true
+  },
+  {
+   "type": "soldier",
+   "x": 38,
+   "y": 11,
+   "unique": {
+    "kind": "item:coat_plated",
+    "flag": "got_plated"
+   }
+  },
+  {
+   "type": "drone",
+   "x": 20,
+   "y": 6
+  },
+  {
+   "type": "drone",
+   "x": 33,
+   "y": 17
+  },
+  {
+   "type": "revenant",
+   "x": 14,
+   "y": 11,
+   "rise": true
+  },
+  {
+   "type": "revenant",
+   "x": 5,
+   "y": 18
+  },
+  {
+   "type": "revenant",
+   "x": 22,
+   "y": 25
+  }
+ ],
+ "tiles": {
+  "width": 48,
+  "height": 28,
+  "rows": [
+   "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+   "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+   "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB..............................................",
+   "BB..............................................",
+   "BB..............................................",
+   "BB.........SSSSSSSSSSSS......SSSSSSSSSSSSSSSSSBB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BBSSSSSSSS....................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "BB............................................BB",
+   "................................................",
+   "................................................",
+   "................................................",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF....FFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF....FFFFFFFFFF",
+   "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF..==FFFFFFFFFF"
+  ]
+ },
+ "doors": [
+  {
+   "side": "R",
+   "idx": 0,
+   "cx": 3,
+   "cy": 0,
+   "to": "chapel"
+  },
+  {
+   "side": "L",
+   "idx": 1,
+   "cx": 2,
+   "cy": 1,
+   "to": "gate"
+  },
+  {
+   "side": "R",
+   "idx": 1,
+   "cx": 3,
+   "cy": 1,
+   "to": "shrine"
+  },
+  {
+   "side": "B",
+   "idx": 1,
+   "cx": 3,
+   "cy": 1,
+   "to": "catacombs"
+  }
+ ],
+ "bg": "atrium",
+ "spawners": [
+  {
+   "type": "revenant",
+   "y": 25,
+   "x0": 3,
+   "x1": 33,
+   "max": 2,
+   "every": 150
+  },
+  {
+   "type": "revenant",
+   "y": 11,
+   "x0": 29,
+   "x1": 45,
+   "max": 1,
+   "every": 220
+  }
+ ]
+}

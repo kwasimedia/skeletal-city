@@ -1,0 +1,433 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { REPO, RELEASES, absolute, href } from '../lib/site';
+
+const facts = [
+  ['Game', 'Skeletal City'],
+  ['Genre', 'Neon gothic action-platformer'],
+  ['Platforms', 'Web browser (desktop) · Windows'],
+  ['Release', 'December 2026'],
+  ['Price', 'Free'],
+  ['Engine', 'Godot 4.8'],
+  ['Players', 'Single-player'],
+  ['Controls', 'Keyboard + mouse · controller'],
+];
+
+const pressShots = [
+  { src: '/images/hero-gate.webp', caption: 'Rain Gate — the first floor' },
+  { src: '/images/choir.webp', caption: 'The Choirmaster — Choir Loft' },
+  { src: '/images/ward-nine.webp', caption: 'Ward Nine Street — the Sim Floor' },
+  { src: '/images/sky-garden.webp', caption: 'Sky Garden — Executive Levels' },
+  { src: '/images/founder.webp', caption: 'The Founder — Brain Core' },
+  { src: '/images/dawn.webp', caption: 'Dawn after the last floor' },
+];
+---
+<BaseLayout
+  title="Press kit — Skeletal City"
+  description="Fact sheet, game description, screenshots and brand assets for Skeletal City."
+  image="/images/og.png"
+>
+  <section class="prose-page">
+    <div class="container">
+      <header class="press-head">
+        <p class="kicker">Press kit</p>
+        <h1 class="display">Cover the <em>ascent.</em></h1>
+        <p class="lead">
+          Everything you need to write about Skeletal City: the facts, the story in two lengths, real screenshots and
+          the artwork.
+        </p>
+        <div class="btn-row press-head__buttons">
+          <a class="btn btn--primary" href={href('/press/skeletal-city-press-kit.zip')} download>
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 2v9m0 0L4.5 7.5M8 11l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" />
+            </svg>
+            Download press kit (.zip)
+          </a>
+          <a class="btn" href={REPO} target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+        </div>
+        <p class="press-head__hint">
+          The zip holds six screenshots, the game icon and a plain-text fact sheet. Accent colour: <span class="swatch swatch--cyan"></span>
+          <code>#5ce8ff</code> / <span class="swatch swatch--magenta"></span> <code>#ff4bc5</code> on near-black.
+        </p>
+      </header>
+
+      <div class="press-grid">
+        <section class="panel press-facts" aria-labelledby="facts-title">
+          <p class="kicker">Fact sheet</p>
+          <h2 id="facts-title">The short version</h2>
+          <dl>
+            {facts.map(([label, value]) => (
+              <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+            <div>
+              <dt>Website</dt>
+              <dd><a href={absolute('/')}>kwasimedia.github.io/skeletal-city</a></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="press-copy">
+          <p class="kicker">Boilerplate</p>
+          <h2>About the game</h2>
+          <h3>Short description</h3>
+          <p class="press-copy__quote">
+            Skeletal City is a free neon gothic action-platformer about climbing a seven-floor arcology with a chain-whip
+            and shutting down the mind that runs it.
+          </p>
+          <h3>Long description</h3>
+          <p>
+            Ostrander-Kiel doesn’t waste anything — not its workers, not its dead, not the city outside. Its founder is
+            still up there, wired into the building. You are Tobin Krall: ex-guard, current problem, back at the Rain
+            Gate with a mono-wire chain-whip and a contract.
+          </p>
+          <p>
+            Climb seven floors of hand-built rooms, from the chapel in the lower tower to the helipad rooftop. Fight
+            your way through the harvest levels, a too-perfect dream of a street called Ward Nine, the Archives and
+            the executive suites. Guard, parry and send enemy fire back. Equip new whips, coats and accessories; carry
+            eight kinds of sub-weapon; and beat each floor’s bosses to unlock a new way to move.
+          </p>
+          <p>
+            The full game is free in a desktop browser, needs no install, and also has a Windows build. Keyboard and
+            controller are supported.
+          </p>
+          <h3>Key features</h3>
+          <ul>
+            <li>Seven floors and 88 hand-built rooms, from the Rain Gate to the Summit.</li>
+            <li>Mono-whip combat with light, heavy, launcher, air and dash attacks — plus guarding and perfect parries.</li>
+            <li>Eight sub-weapons, including Arc-Daggers, EMP Grenades, Razor Discs, Guard Drones and a Stasis Stamp.</li>
+            <li>Five traversal powers earned from sub-bosses: Pod Slide, Grapple Line, Mag Boots, Phase Shift and Updraft Thruster.</li>
+            <li>Weapons, coats and accessories to equip, plus four save slots and suspend saves.</li>
+            <li>Plays free in a desktop browser (single-threaded Godot 4.8 Web export) or on Windows.</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="press-screens" aria-labelledby="press-shots-title">
+        <div class="press-section-head">
+          <div>
+            <p class="kicker">Assets</p>
+            <h2 id="press-shots-title">Screenshots</h2>
+          </div>
+          <p>All six full-resolution PNGs are in the press kit. Use them for editorial coverage of Skeletal City.</p>
+        </div>
+        <div class="press-screens__grid">
+          {pressShots.map((shot) => (
+            <figure>
+              <img src={href(shot.src)} alt={shot.caption} loading="lazy" decoding="async" />
+              <figcaption>{shot.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <section class="press-notes">
+        <div class="panel press-notes__card">
+          <p class="kicker">Credits &amp; licence</p>
+          <h2>How you can use it</h2>
+          <p>
+            Screenshots, the game icon and the Skeletal City name may be used for editorial coverage of the game.
+            Everything else — code, art, audio and text — is © 2026 Skeletal City, all rights reserved, except
+            third-party components noted on the <a href={href('/credits/')}>credits &amp; licenses</a> page.
+          </p>
+        </div>
+        <div class="panel press-notes__card">
+          <p class="kicker">Links</p>
+          <h2>Find it</h2>
+          <ul class="press-links">
+            <li><span>Play</span><a href={href('/play/')}>kwasimedia.github.io/skeletal-city/play/</a></li>
+            <li><span>Source</span><a href={REPO} target="_blank" rel="noopener noreferrer">github.com/kwasimedia/skeletal-city</a></li>
+            <li><span>Releases</span><a href={RELEASES} target="_blank" rel="noopener noreferrer">Windows build on GitHub Releases</a></li>
+            <li><span>Contact</span><a href={`${REPO}/issues`} target="_blank" rel="noopener noreferrer">Open an issue on GitHub</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .press-head {
+    max-width: 960px;
+    margin-bottom: clamp(2.6rem, 5vw, 4.4rem);
+  }
+
+  .press-head h1 {
+    margin-bottom: 1.15rem;
+    font-size: clamp(3.1rem, 7vw, 6.4rem);
+    line-height: 0.86;
+  }
+
+  .press-head h1 em {
+    color: var(--cyan);
+    font-style: italic;
+  }
+
+  .press-head .lead {
+    max-width: 58ch;
+    margin-bottom: 1.6rem;
+  }
+
+  .press-head__hint {
+    margin: 1.2rem 0 0;
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    line-height: 1.8;
+  }
+
+  .press-head__hint code {
+    font-size: 0.9em;
+  }
+
+  .swatch {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 0 0.2rem 0 0.25rem;
+    border-radius: 50%;
+  }
+
+  .swatch--cyan {
+    background: var(--cyan);
+  }
+
+  .swatch--magenta {
+    background: var(--magenta);
+  }
+
+  .press-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.74fr) minmax(0, 1.26fr);
+    gap: clamp(1.1rem, 3vw, 2.8rem);
+    align-items: start;
+  }
+
+  .press-facts {
+    padding: clamp(1.3rem, 2.4vw, 2rem);
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+  }
+
+  .press-facts h2 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.9rem, 3vw, 2.6rem);
+    line-height: 0.92;
+  }
+
+  .press-facts dl {
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .press-facts dl > div {
+    display: grid;
+    grid-template-columns: 5.2rem minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0.58rem 0;
+    border-bottom: 1px solid rgba(190, 175, 255, 0.09);
+  }
+
+  .press-facts dt {
+    color: var(--faint);
+    font-family: var(--font-pixel);
+    font-size: 0.47rem;
+    letter-spacing: 0.03em;
+    line-height: 1.9;
+    text-transform: uppercase;
+  }
+
+  .press-facts dd {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .press-facts dd a {
+    color: var(--cyan);
+    font-size: 0.78rem;
+    word-break: break-word;
+  }
+
+  .press-copy h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(2.4rem, 4.6vw, 4rem);
+    line-height: 0.9;
+  }
+
+  .press-copy h3 {
+    margin: 1.6rem 0 0.6rem;
+    color: var(--cyan);
+    font-family: var(--font-pixel);
+    font-size: 0.56rem;
+    font-weight: 400;
+    letter-spacing: 0.045em;
+    line-height: 1.9;
+  }
+
+  .press-copy p,
+  .press-copy li {
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 0.97rem;
+    line-height: 1.7;
+  }
+
+  .press-copy ul {
+    padding-left: 1.1rem;
+    margin: 0;
+  }
+
+  .press-copy li {
+    margin-bottom: 0.45rem;
+  }
+
+  .press-copy li::marker {
+    color: var(--magenta);
+  }
+
+  .press-copy__quote {
+    padding: 1.1rem 1.25rem;
+    border-left: 2px solid var(--magenta);
+    background: rgba(255, 255, 255, 0.025);
+    color: var(--text) !important;
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.16 !important;
+  }
+
+  .press-screens {
+    margin-top: clamp(3.4rem, 7vw, 6rem);
+  }
+
+  .press-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem 2.5rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .press-section-head h2 {
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+    line-height: 0.88;
+  }
+
+  .press-section-head p {
+    max-width: 38ch;
+    margin: 0 0 0.25rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .press-screens__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .press-screens__grid figure {
+    margin: 0;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    background: var(--bg-deep);
+  }
+
+  .press-screens__grid img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .press-screens__grid figcaption {
+    padding: 0.65rem 0.8rem;
+    color: var(--faint);
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    line-height: 1.55;
+  }
+
+  .press-notes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: clamp(2.4rem, 5vw, 4rem);
+  }
+
+  .press-notes__card {
+    padding: clamp(1.3rem, 2.4vw, 2rem);
+  }
+
+  .press-notes__card h2 {
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.9rem, 3vw, 2.7rem);
+    line-height: 0.9;
+  }
+
+  .press-notes__card p {
+    color: var(--muted);
+    font-size: 0.91rem;
+    line-height: 1.7;
+  }
+
+  .press-links {
+    display: grid;
+    gap: 0.65rem;
+    padding: 0;
+    margin: 1rem 0 0;
+    list-style: none;
+  }
+
+  .press-links li {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.7rem;
+    align-items: baseline;
+  }
+
+  .press-links span {
+    color: var(--faint);
+    font-family: var(--font-pixel);
+    font-size: 0.46rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .press-links a {
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 860px) {
+    .press-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .press-facts {
+      position: static;
+    }
+
+    .press-screens__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .press-section-head {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .press-screens__grid,
+    .press-notes {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

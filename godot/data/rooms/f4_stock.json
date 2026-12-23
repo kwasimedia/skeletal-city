@@ -1,0 +1,22 @@
+{
+ "id":"f4_stock","name":"Private Stock","area":"archive","floor":4,"gx":2,"gy":29,"w":1,"h":1,"theme":"relay","bg":"f4_vault",
+ "props":[],"stairs":[],"spawners":[],"enemies":[],
+ "ents":[{"type":"item","id":"index_seal","x":6,"y":9.25,"flag":"got_index_seal"}],
+ "doors":[{"side":"R","idx":0,"cx":2,"cy":29,"to":"f4_workshop"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP......................",
+  "PP......................",
+  "PP......................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}

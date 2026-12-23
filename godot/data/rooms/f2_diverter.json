@@ -1,0 +1,24 @@
+{
+ "id":"f2_diverter","name":"Diverter Line","area":"onboarding","floor":2,
+ "gx":5,"gy":11,"w":1,"h":1,"theme":"relay","bg":"f2_processing",
+ "stairs":[],"props":[],"spawners":[],"enemies":[],
+ "ents":[{"type":"line_belt"},{"type":"lamp","x":5,"y":6,"chain":64,"drop":"hp"}],
+ "doors":[{"side":"L","idx":0,"cx":5,"cy":11,"to":"f2_foreman"},
+          {"side":"R","idx":0,"cx":5,"cy":11,"to":"f2_conveyor"}],
+ "tiles":{"width":24,"height":14,"rows":[
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "PP....................PP",
+  "........................",
+  "........................",
+  "........................",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP",
+  "PPPPPPPPPPPPPPPPPPPPPPPP"
+ ]}
+}
