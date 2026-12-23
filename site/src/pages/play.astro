@@ -802,6 +802,16 @@ const poster = href('/images/hero-gate.webp');
       } catch {
         frame.focus();
       }
+      // Some browsers settle focus a beat after the loading overlay is removed.
+      window.setTimeout(() => {
+        try {
+          frame.focus();
+          frame.contentWindow?.focus();
+          frame.contentDocument?.getElementById('canvas')?.focus();
+        } catch {
+          /* focus is a convenience; the player can always click the game */
+        }
+      }, 80);
     };
 
     const checkIframe = () => {
@@ -812,6 +822,10 @@ const poster = href('/images/hero-gate.webp');
         return;
       }
       if (!doc) return;
+      // While the iframe is navigating, its document is still the initial empty
+      // about:blank page. It has no #status element, so without this guard it would
+      // look exactly like a finished load. Only accept the real game shell.
+      if (!doc.location.pathname.endsWith('/game/index.html') || !doc.getElementById('canvas')) return;
       const notice = doc.getElementById('status-notice') as HTMLElement | null;
       if (notice && notice.textContent?.trim() && notice.style.display !== 'none') {
         showError(notice.textContent.trim());
